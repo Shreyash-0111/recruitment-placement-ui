@@ -379,6 +379,7 @@ a:hover {
    5. Cards, KPI Grids & Recruitment Funnel
    -------------------------------------------------------------------------- */
 .card {
+  min-width: 0;
   background-color: var(--color-surface);
   border: 1px solid var(--color-border-light);
   border-radius: var(--radius-lg);
@@ -1081,7 +1082,7 @@ textarea.form-control {
   }
 
   .grid-2 {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
