@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Recruitment &amp; Placement Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-wrap">
+        <img src="images/logo.png" alt="Kiran Academy Logo" class="brand-logo">
+        <div>
+          <div class="system-title">Recruitment &amp; Placement Management System</div>
+          <span class="system-subtitle">Kiran Academy</span>
+        </div>
+      </div>
+      <div class="header-user">
+        <div class="user-info">
+          <div class="user-name">recruiter@demo.com</div>
+        </div>
+        <span class="role-pill">Recruiter</span>
+        <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="app-sidebar" aria-label="Main navigation">
+        <ul class="sidebar-nav">
+          <li><a href="dashboard.html" class="nav-link active" aria-current="page">Dashboard</a></li>
+          <li><a href="candidates.html" class="nav-link">Candidates</a></li>
+          <li><a href="companies.html" class="nav-link">Companies</a></li>
+          <li><a href="jobs.html" class="nav-link">Jobs</a></li>
+          <li><a href="applications.html" class="nav-link">Applications</a></li>
+          <li><a href="interviews.html" class="nav-link">Interviews</a></li>
+          <li><a href="placement-process.html" class="nav-link">Placement Process</a></li>
+          <li><a href="reports.html" class="nav-link">Reports</a></li>
+        </ul>
+        <div class="sidebar-footer">
+          <ul class="sidebar-nav">
+            <li><a href="login.html" class="nav-link">Logout</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="app-main">
+        <div class="container-inner">
+          <div class="page-header">
+            <div>
+              <nav class="breadcrumb" aria-label="Breadcrumb">
+                <span>Home</span> <span>/</span> <strong>Dashboard</strong>
+              </nav>
+              <h1>Dashboard</h1>
+              <p class="text-muted">Operational recruitment and placement overview as of 02-Nov-2026.</p>
+            </div>
+            <div class="page-actions">
+              <a href="candidates.html" class="btn btn-primary">View Candidates</a>
+              <a href="jobs.html" class="btn btn-outline">View Open Jobs</a>
+              <a href="interviews.html" class="btn btn-outline">View Interviews</a>
+              <a href="reports.html" class="btn btn-outline">View Reports</a>
+            </div>
+          </div>
+
+          <section class="kpi-grid" aria-label="Operational Summary Cards">
+            <div class="kpi-card">
+              <div class="kpi-label">Total Candidates</div>
+              <div class="kpi-value">2,450</div>
+              <div class="kpi-sub">Registered across batches</div>
+            </div>
+            <div class="kpi-card kpi-info">
+              <div class="kpi-label">Active Candidates</div>
+              <div class="kpi-value">1,620</div>
+              <div class="kpi-sub">Available for placement</div>
+            </div>
+            <div class="kpi-card kpi-neutral">
+              <div class="kpi-label">Companies</div>
+              <div class="kpi-value">85</div>
+              <div class="kpi-sub">Active hiring partners</div>
+            </div>
+            <div class="kpi-card kpi-info">
+              <div class="kpi-label">Open Jobs</div>
+              <div class="kpi-value">28</div>
+              <div class="kpi-sub">Active requirements</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Applications</div>
+              <div class="kpi-value">1,200</div>
+              <div class="kpi-sub">Period: 01-Jan to 02-Nov-2026</div>
+            </div>
+            <div class="kpi-card kpi-warn">
+              <div class="kpi-label">Interviews Today</div>
+              <div class="kpi-value">14</div>
+              <div class="kpi-sub">Scheduled &amp; upcoming</div>
+            </div>
+            <div class="kpi-card kpi-success">
+              <div class="kpi-label">Selected</div>
+              <div class="kpi-value">210</div>
+              <div class="kpi-sub">Offers extended</div>
+            </div>
+            <div class="kpi-card kpi-success">
+              <div class="kpi-label">Placed</div>
+              <div class="kpi-value">685</div>
+              <div class="kpi-sub">Cumulative placements</div>
+            </div>
+          </section>
+
+          <div class="grid-2">
+            <section class="card" aria-labelledby="funnel-title">
+              <div class="card-header">
+                <h2 id="funnel-title">Recruitment Funnel (01-Jan-2026 to 02-Nov-2026)</h2>
+                <a href="reports.html" class="btn btn-outline btn-sm">View Reports</a>
+              </div>
+              <div class="funnel-list">
+                <div class="funnel-row">
+                  <div class="funnel-meta"><span>Applications</span><span>1,200 (100%)</span></div>
+                  <div class="funnel-track"><div class="funnel-fill" style="width: 100%;"></div></div>
+                </div>
+                <div class="funnel-row">
+                  <div class="funnel-meta"><span>Shortlisted</span><span>760 (63.3%)</span></div>
+                  <div class="funnel-track"><div class="funnel-fill stage-2" style="width: 63.3%;"></div></div>
+                </div>
+                <div class="funnel-row">
+                  <div class="funnel-meta"><span>Interviewed</span><span>480 (40.0%)</span></div>
+                  <div class="funnel-track"><div class="funnel-fill stage-3" style="width: 40%;"></div></div>
+                </div>
+                <div class="funnel-row">
+                  <div class="funnel-meta"><span>Selected</span><span>210 (17.5%)</span></div>
+                  <div class="funnel-track"><div class="funnel-fill stage-4" style="width: 17.5%;"></div></div>
+                </div>
+                <div class="funnel-row">
+                  <div class="funnel-meta"><span>Joined</span><span>175 (14.6%)</span></div>
+                  <div class="funnel-track"><div class="funnel-fill stage-5" style="width: 14.6%;"></div></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="card" aria-labelledby="quick-actions-title">
+              <div class="card-header">
+                <h2 id="quick-actions-title">Quick Actions</h2>
+              </div>
+              <p class="text-muted mb-md">Jump directly to common recruitment and placement tasks:</p>
+              <div class="btn-group mb-lg">
+                <a href="candidates.html" class="btn btn-primary">View Candidates</a>
+                <a href="jobs.html" class="btn btn-primary">View Open Jobs</a>
+                <a href="interviews.html" class="btn btn-outline">View Interviews</a>
+                <a href="reports.html" class="btn btn-outline">View Reports</a>
+              </div>
+              <div class="btn-group">
+                <a href="candidate-form.html" class="btn btn-secondary btn-sm">+ Add Candidate</a>
+                <a href="job-form.html" class="btn btn-secondary btn-sm">+ Create Job</a>
+                <a href="applications.html" class="btn btn-secondary btn-sm">Review Applications</a>
+                <a href="placement-process.html" class="btn btn-secondary btn-sm">Placement Process</a>
+              </div>
+            </section>
+          </div>
+
+          <section class="card" aria-labelledby="upcoming-interviews-title">
+            <div class="card-header">
+              <h2 id="upcoming-interviews-title">Upcoming Interviews</h2>
+              <a href="interviews.html" class="btn btn-outline btn-sm">View Interviews</a>
+            </div>
+            <div class="table-wrapper">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Interview ID</th>
+                    <th>Candidate</th>
+                    <th>Company</th>
+                    <th>Job Code</th>
+                    <th>Round</th>
+                    <th>Date &amp; Time</th>
+                    <th>Mode</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>INT1008</td>
+                    <td><a href="candidate-details.html">Rahul Patil</a></td>
+                    <td>Infosys</td>
+                    <td>JOB-2026-001</td>
+                    <td>Technical</td>
+                    <td>03-Nov-2026 11:30 AM</td>
+                    <td>ONLINE</td>
+                    <td><span class="badge badge-info">SCHEDULED</span></td>
+                    <td><a href="placement-process.html" class="btn btn-outline btn-sm">Add Feedback</a></td>
+                  </tr>
+                  <tr>
+                    <td>INT1005</td>
+                    <td>Amit Deshmukh</td>
+                    <td>Capgemini</td>
+                    <td>JOB-2026-004</td>
+                    <td>Aptitude</td>
+                    <td>04-Nov-2026 10:30 AM</td>
+                    <td>ONLINE</td>
+                    <td><span class="badge badge-info">SCHEDULED</span></td>
+                    <td><a href="interviews.html" class="btn btn-outline btn-sm">Manage</a></td>
+                  </tr>
+                  <tr>
+                    <td>INT1006</td>
+                    <td>Neha Verma</td>
+                    <td>Wipro</td>
+                    <td>JOB-2026-003</td>
+                    <td>Technical</td>
+                    <td>05-Nov-2026 03:00 PM</td>
+                    <td>TELEPHONIC</td>
+                    <td><span class="badge badge-warn">RESCHEDULED</span></td>
+                    <td><a href="interviews.html" class="btn btn-outline btn-sm">Manage</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <div class="grid-2">
+            <section class="card" aria-labelledby="recent-jobs-title">
+              <div class="card-header">
+                <h2 id="recent-jobs-title">Recent Job Openings</h2>
+                <a href="jobs.html" class="btn btn-outline btn-sm">View Open Jobs</a>
+              </div>
+              <div class="table-wrapper">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Job Code</th>
+                      <th>Company</th>
+                      <th>Job Title</th>
+                      <th>Openings</th>
+                      <th>Location</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>JOB-2026-001</td>
+                      <td>Infosys</td>
+                      <td>Associate Java Developer</td>
+                      <td>15</td>
+                      <td>Pune</td>
+                      <td><span class="badge badge-success">OPEN</span></td>
+                    </tr>
+                    <tr>
+                      <td>JOB-2026-002</td>
+                      <td>TCS</td>
+                      <td>Java Developer</td>
+                      <td>10</td>
+                      <td>Pune</td>
+                      <td><span class="badge badge-success">OPEN</span></td>
+                    </tr>
+                    <tr>
+                      <td>JOB-2026-004</td>
+                      <td>Capgemini</td>
+                      <td>QA Automation Engineer</td>
+                      <td>6</td>
+                      <td>Mumbai</td>
+                      <td><span class="badge badge-success">OPEN</span></td>
+                    </tr>
+                    <tr>
+                      <td>JOB-2026-006</td>
+                      <td>Infosys</td>
+                      <td>Software Test Trainee</td>
+                      <td>12</td>
+                      <td>Pune</td>
+                      <td><span class="badge badge-success">OPEN</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="card" aria-labelledby="recent-placements-title">
+              <div class="card-header">
+                <h2 id="recent-placements-title">Recent Placements</h2>
+                <a href="placement-process.html" class="btn btn-outline btn-sm">Placement Process</a>
+              </div>
+              <div class="table-wrapper">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Offer ID</th>
+                      <th>Candidate</th>
+                      <th>Company</th>
+                      <th>Package</th>
+                      <th>Joining Date</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>OFF1004</td>
+                      <td>Siddharth Nair</td>
+                      <td>TCS</td>
+                      <td>5.5 LPA</td>
+                      <td>30-Oct-2026</td>
+                      <td><span class="badge badge-success">JOINED</span></td>
+                    </tr>
+                    <tr>
+                      <td>OFF1003</td>
+                      <td>Priya Sharma</td>
+                      <td>TechNova Labs</td>
+                      <td>3.4 LPA</td>
+                      <td>20-Oct-2026</td>
+                      <td><span class="badge badge-success">JOINED</span></td>
+                    </tr>
+                    <tr>
+                      <td>OFF1002</td>
+                      <td>Sneha Kulkarni</td>
+                      <td>Wipro</td>
+                      <td>4.8 LPA</td>
+                      <td>15-Oct-2026</td>
+                      <td><span class="badge badge-success">JOINED</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

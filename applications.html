@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Applications | Recruitment &amp; Placement Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-wrap">
+        <img src="images/logo.png" alt="Kiran Academy Logo" class="brand-logo">
+        <div>
+          <div class="system-title">Recruitment &amp; Placement Management System</div>
+          <span class="system-subtitle">Kiran Academy</span>
+        </div>
+      </div>
+      <div class="header-user">
+        <div class="user-info">
+          <div class="user-name">recruiter@demo.com</div>
+        </div>
+        <span class="role-pill">Recruiter</span>
+        <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="app-sidebar" aria-label="Main navigation">
+        <ul class="sidebar-nav">
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+          <li><a href="candidates.html" class="nav-link">Candidates</a></li>
+          <li><a href="companies.html" class="nav-link">Companies</a></li>
+          <li><a href="jobs.html" class="nav-link">Jobs</a></li>
+          <li><a href="applications.html" class="nav-link active" aria-current="page">Applications</a></li>
+          <li><a href="interviews.html" class="nav-link">Interviews</a></li>
+          <li><a href="placement-process.html" class="nav-link">Placement Process</a></li>
+          <li><a href="reports.html" class="nav-link">Reports</a></li>
+        </ul>
+        <div class="sidebar-footer">
+          <ul class="sidebar-nav">
+            <li><a href="login.html" class="nav-link">Logout</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="app-main">
+        <div class="container-inner">
+          <div class="page-header">
+            <div>
+              <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="dashboard.html">Home</a> <span>/</span> <strong>Applications</strong>
+              </nav>
+              <h1>Applications</h1>
+              <p class="text-muted">Track the complete candidate-job application pipeline.</p>
+            </div>
+            <div class="page-actions">
+              <a href="interviews.html" class="btn btn-primary">Schedule Interview</a>
+            </div>
+          </div>
+
+          <section class="kpi-grid" aria-label="Pipeline Summary">
+            <div class="kpi-card">
+              <div class="kpi-label">Total Sample Apps</div>
+              <div class="kpi-value">13</div>
+              <div class="kpi-sub">APP1001 to APP1013</div>
+            </div>
+            <div class="kpi-card kpi-info">
+              <div class="kpi-label">Applied / Eligible</div>
+              <div class="kpi-value">2</div>
+              <div class="kpi-sub">Awaiting shortlisting</div>
+            </div>
+            <div class="kpi-card kpi-info">
+              <div class="kpi-label">Shortlisted</div>
+              <div class="kpi-value">1</div>
+              <div class="kpi-sub">Ready for interview</div>
+            </div>
+            <div class="kpi-card kpi-warn">
+              <div class="kpi-label">Interview Scheduled</div>
+              <div class="kpi-value">2</div>
+              <div class="kpi-sub">Active interview rounds</div>
+            </div>
+            <div class="kpi-card kpi-success">
+              <div class="kpi-label">Selected</div>
+              <div class="kpi-value">4</div>
+              <div class="kpi-sub">Cleared all rounds</div>
+            </div>
+            <div class="kpi-card kpi-neutral">
+              <div class="kpi-label">Rejected / Withdrawn</div>
+              <div class="kpi-value">4</div>
+              <div class="kpi-sub">2 Rejected, 2 Withdrawn</div>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="app-filter-title">
+            <div class="card-header">
+              <h2 id="app-filter-title">Application Filters</h2>
+            </div>
+            <form action="applications.html" method="get">
+              <div class="filter-grid">
+                <div class="form-group">
+                  <label for="app-id">Application ID</label>
+                  <input type="text" id="app-id" name="app_id" class="form-control" placeholder="e.g. APP1001">
+                </div>
+                <div class="form-group">
+                  <label for="app-candidate">Candidate</label>
+                  <input type="text" id="app-candidate" name="candidate" class="form-control" placeholder="e.g. Rahul Patil">
+                </div>
+                <div class="form-group">
+                  <label for="app-company">Company</label>
+                  <select id="app-company" name="company" class="form-control">
+                    <option value="">All Companies</option>
+                    <option value="Infosys">Infosys</option>
+                    <option value="TCS">TCS</option>
+                    <option value="Wipro">Wipro</option>
+                    <option value="Capgemini">Capgemini</option>
+                    <option value="TechNova Labs">TechNova Labs</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="app-job">Job</label>
+                  <select id="app-job" name="job" class="form-control">
+                    <option value="">All Jobs</option>
+                    <option value="JOB-2026-001">JOB-2026-001</option>
+                    <option value="JOB-2026-002">JOB-2026-002</option>
+                    <option value="JOB-2026-003">JOB-2026-003</option>
+                    <option value="JOB-2026-004">JOB-2026-004</option>
+                    <option value="JOB-2026-005">JOB-2026-005</option>
+                    <option value="JOB-2026-006">JOB-2026-006</option>
+                    <option value="JOB-2026-008">JOB-2026-008</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="app-status">Application Status</label>
+                  <select id="app-status" name="status" class="form-control">
+                    <option value="">All Statuses</option>
+                    <option value="APPLIED">APPLIED</option>
+                    <option value="ELIGIBLE">ELIGIBLE</option>
+                    <option value="SHORTLISTED">SHORTLISTED</option>
+                    <option value="INTERVIEW_SCHEDULED">INTERVIEW_SCHEDULED</option>
+                    <option value="SELECTED">SELECTED</option>
+                    <option value="REJECTED">REJECTED</option>
+                    <option value="WITHDRAWN">WITHDRAWN</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="app-date-from">Date From</label>
+                  <input type="date" id="app-date-from" name="date_from" class="form-control">
+                </div>
+                <div class="form-group">
+                  <label for="app-date-to">Date To</label>
+                  <input type="date" id="app-date-to" name="date_to" class="form-control">
+                </div>
+              </div>
+              <div class="btn-group mt-md">
+                <button type="submit" class="btn btn-primary">Search</button>
+                <button type="reset" class="btn btn-secondary">Reset</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="validation-preview" aria-labelledby="app-validation-title">
+            <div class="validation-preview-header" id="app-validation-title">
+              Validation preview (prototype only)
+            </div>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="err-dup-app">Duplicate Application Check (CAN1001 + JOB-2026-001)</label>
+                <input type="text" id="err-dup-app" class="form-control is-invalid" value="CAN1001 Rahul Patil -> JOB-2026-001" readonly>
+                <span class="field-error">Candidate has already applied for this job.</span>
+              </div>
+              <div class="form-group">
+                <label for="err-elig-app">Eligibility Check (APP1007: CAN1005 55%, 1 Backlog vs 60%, 0 Backlogs)</label>
+                <input type="text" id="err-elig-app" class="form-control is-invalid" value="CAN1005 Rohan Joshi -> JOB-2026-001" readonly>
+                <span class="field-error">Candidate does not meet the eligibility criteria.</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="apps-table-title">
+            <div class="card-header">
+              <h2 id="apps-table-title">Applications Pipeline Table</h2>
+              <div class="btn-group">
+                <button type="button" class="btn btn-outline btn-sm">Check Eligibility</button>
+                <button type="button" class="btn btn-secondary btn-sm">Shortlist</button>
+                <button type="button" class="btn btn-danger btn-sm">Reject</button>
+              </div>
+            </div>
+            <div class="table-wrapper">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Application ID</th>
+                    <th>Candidate</th>
+                    <th>Company</th>
+                    <th>Job Code</th>
+                    <th>Eligibility</th>
+                    <th>Application Status</th>
+                    <th>Applied Date</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>APP1001</td>
+                    <td><a href="candidate-details.html">CAN1001 Rahul Patil</a></td>
+                    <td>Infosys</td>
+                    <td>JOB-2026-001</td>
+                    <td><span class="badge badge-success">ELIGIBLE</span></td>
+                    <td><span class="badge badge-info">SHORTLISTED</span></td>
+                    <td>20-Oct-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="interviews.html" class="btn btn-primary btn-sm">Schedule Interview</a>
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View History</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>APP1002</td>
+                    <td><a href="candidate-details.html">CAN1001 Rahul Patil</a></td>
+                    <td>TCS</td>
+                    <td>JOB-2026-002</td>
+                    <td><span class="badge badge-success">ELIGIBLE</span></td>
+                    <td><span class="badge badge-success">SELECTED</span></td>
+                    <td>10-Oct-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="placement-process.html" class="btn btn-outline btn-sm">Placement</a>
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View History</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>APP1003</td>
+                    <td><a href="candidate-details.html">CAN1001 Rahul Patil</a></td>
+                    <td>Wipro</td>
+                    <td>JOB-2026-008</td>
+                    <td><span class="badge badge-success">ELIGIBLE</span></td>
+                    <td><span class="badge badge-neutral">WITHDRAWN</span></td>
+                    <td>12-Oct-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View History</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>APP1004</td>
+                    <td><a href="candidate-details.html">CAN1002 Sneha Kulkarni</a></td>
+                    <td>Wipro</td>
+                    <td>JOB-2026-003</td>
+                    <td><span class="badge badge-success">ELIGIBLE</span></td>
+                    <td><span class="badge badge-success">SELECTED</span></td>
+                    <td>01-Sep-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View History</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>APP1005</td>
+                    <td><a href="candidate-details.html">CAN1003 Amit Deshmukh</a></td>
+                    <td>Capgemini</td>
+                    <td>JOB-2026-004</td>
+                    <td><span class="badge badge-success">ELIGIBLE</span></td>
+                    <td><span class="badge badge-info">INTERVIEW_SCHEDULED</span></td>
+                    <td>22-Oct-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="interviews.html" class="btn btn-outline btn-sm">View Interview</a>
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View History</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>APP1006</td>
+                    <td><a href="candidate-details.html">CAN1004 Priya Sharma</a></td>
+                    <td>TechNova Labs</td>
+                    <td>JOB-2026-005</td>
+                    <td><span class="badge badge-success">ELIGIBLE</span></td>
+                    <td><span class="badge badge-success">SELECTED</span></td>
+                    <td>05-Sep-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View History</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>APP1007</td>
+                    <td><a href="candidate-details.html">CAN1005 Rohan Joshi</a></td>
+                    <td>Infosys</td>
+                    <td>JOB-2026-001</td>
+                    <td><span class="badge badge-danger">NOT_ELIGIBLE</span></td>
+                    <td><span class="badge badge-danger">REJECTED</span></td>
+                    <td>23-Oct-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View History</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>APP1008</td>
+                    <td><a href="candidate-details.html">CAN1006 Neha Verma</a></td>
+                    <td>Wipro</td>
+                    <td>JOB-2026-003</td>
+                    <td><span class="badge badge-success">ELIGIBLE</span></td>
+                    <td><span class="badge badge-info">INTERVIEW_SCHEDULED</span></td>
+                    <td>24-Oct-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="interviews.html" class="btn btn-outline btn-sm">View Interview</a>
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View History</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>APP1009</td>
+                    <td><a href="candidate-details.html">CAN1007 Siddharth Nair</a></td>
+                    <td>TCS</td>
+                    <td>JOB-2026-002</td>
+                    <td><span class="badge badge-success">ELIGIBLE</span></td>
+                    <td><span class="badge badge-success">SELECTED</span></td>
+                    <td>20-Sep-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View History</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>APP1010</td>
+                    <td><a href="candidate-details.html">CAN1008 Pooja Chavan</a></td>
+                    <td>Infosys</td>
+                    <td>JOB-2026-006</td>
+                    <td><span class="badge badge-success">ELIGIBLE</span></td>
+                    <td><span class="badge badge-neutral">WITHDRAWN</span></td>
+                    <td>21-Oct-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View History</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>APP1011</td>
+                    <td><a href="candidate-details.html">CAN1009 Karan More</a></td>
+                    <td>TechNova Labs</td>
+                    <td>JOB-2026-005</td>
+                    <td><span class="badge badge-success">ELIGIBLE</span></td>
+                    <td><span class="badge badge-danger">REJECTED</span></td>
+                    <td>15-Oct-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View History</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>APP1012</td>
+                    <td><a href="candidate-details.html">CAN1003 Amit Deshmukh</a></td>
+                    <td>Infosys</td>
+                    <td>JOB-2026-006</td>
+                    <td>- (not checked yet)</td>
+                    <td><span class="badge badge-info">APPLIED</span></td>
+                    <td>27-Oct-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <button type="button" class="btn btn-outline btn-sm">Check Eligibility</button>
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View History</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>APP1013</td>
+                    <td><a href="candidate-details.html">CAN1005 Rohan Joshi</a></td>
+                    <td>Infosys</td>
+                    <td>JOB-2026-006</td>
+                    <td><span class="badge badge-success">ELIGIBLE</span></td>
+                    <td><span class="badge badge-success">ELIGIBLE</span></td>
+                    <td>25-Oct-2026</td>
+                    <td>
+                      <div class="table-actions">
+                        <button type="button" class="btn btn-secondary btn-sm">Shortlist</button>
+                        <button type="button" class="btn btn-danger btn-sm">Reject</button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
