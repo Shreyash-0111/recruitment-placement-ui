@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candidate Add / Edit | Recruitment &amp; Placement Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-wrap">
+        <img src="images/logo.png" alt="Kiran Academy Logo" class="brand-logo">
+        <div>
+          <div class="system-title">Recruitment &amp; Placement Management System</div>
+          <span class="system-subtitle">Kiran Academy</span>
+        </div>
+      </div>
+      <div class="header-user">
+        <div class="user-info">
+          <div class="user-name">recruiter@demo.com</div>
+        </div>
+        <span class="role-pill">Recruiter</span>
+        <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="app-sidebar" aria-label="Main navigation">
+        <ul class="sidebar-nav">
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+          <li><a href="candidates.html" class="nav-link active" aria-current="page">Candidates</a></li>
+          <li><a href="companies.html" class="nav-link">Companies</a></li>
+          <li><a href="jobs.html" class="nav-link">Jobs</a></li>
+          <li><a href="applications.html" class="nav-link">Applications</a></li>
+          <li><a href="interviews.html" class="nav-link">Interviews</a></li>
+          <li><a href="placement-process.html" class="nav-link">Placement Process</a></li>
+          <li><a href="reports.html" class="nav-link">Reports</a></li>
+        </ul>
+        <div class="sidebar-footer">
+          <ul class="sidebar-nav">
+            <li><a href="login.html" class="nav-link">Logout</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="app-main">
+        <div class="container-inner">
+          <div class="page-header">
+            <div>
+              <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="dashboard.html">Home</a> <span>/</span>
+                <a href="candidates.html">Candidates</a> <span>/</span>
+                <strong>Add / Edit Candidate</strong>
+              </nav>
+              <h1>Candidate Add / Edit</h1>
+              <p class="text-muted">Pre-filled sample record: CAN1001 Rahul Patil (prototype edit view).</p>
+            </div>
+            <div class="page-actions">
+              <a href="candidates.html" class="btn btn-secondary">Back to Candidate List</a>
+            </div>
+          </div>
+
+          <section class="card" aria-labelledby="candidate-form-title">
+            <div class="card-header">
+              <h2 id="candidate-form-title">Candidate Profile Form</h2>
+              <span class="badge badge-success">ACTIVE</span>
+            </div>
+
+            <form action="candidates.html" method="get">
+              <div class="form-section">
+                <h3 class="form-section-title">Personal Information</h3>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="full-name">Full Name <span class="required-mark">*</span></label>
+                    <input type="text" id="full-name" name="full_name" class="form-control" value="Rahul Patil" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Email <span class="required-mark">*</span></label>
+                    <input type="email" id="email" name="email" class="form-control" value="rahul.patil@demo.com" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="mobile">Mobile <span class="required-mark">*</span></label>
+                    <input type="text" id="mobile" name="mobile" class="form-control" value="9876543210" maxlength="10" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob" class="form-control" value="2003-05-14">
+                  </div>
+                  <div class="form-group">
+                    <label>Gender</label>
+                    <div class="radio-group">
+                      <label class="radio-item"><input type="radio" name="gender" value="Male" checked> Male</label>
+                      <label class="radio-item"><input type="radio" name="gender" value="Female"> Female</label>
+                      <label class="radio-item"><input type="radio" name="gender" value="Other"> Other</label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-section">
+                <h3 class="form-section-title">Academic Information</h3>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="qualification">Qualification <span class="required-mark">*</span></label>
+                    <select id="qualification" name="qualification" class="form-control" required>
+                      <option value="">-- Select Qualification --</option>
+                      <option value="BE" selected>BE</option>
+                      <option value="BTech">BTech</option>
+                      <option value="MCA">MCA</option>
+                      <option value="BSc">BSc</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="college">College <span class="required-mark">*</span></label>
+                    <input type="text" id="college" name="college" class="form-control" value="Pune Institute of Engineering" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="university">University</label>
+                    <input type="text" id="university" name="university" class="form-control" value="Savitribai Phule Pune University">
+                  </div>
+                  <div class="form-group">
+                    <label for="passing-year">Passing Year <span class="required-mark">*</span></label>
+                    <select id="passing-year" name="passing_year" class="form-control" required>
+                      <option value="2023">2023</option>
+                      <option value="2024">2024</option>
+                      <option value="2025" selected>2025</option>
+                      <option value="2026">2026</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="percentage">Percentage / CGPA <span class="required-mark">*</span></label>
+                    <input type="number" id="percentage" name="percentage" class="form-control" value="68" min="0" max="100" step="0.1" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="backlogs">Backlog Count <span class="required-mark">*</span></label>
+                    <input type="number" id="backlogs" name="backlogs" class="form-control" value="0" min="0" required>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-section">
+                <h3 class="form-section-title">Skills</h3>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="primary-tech">Primary Technology <span class="required-mark">*</span></label>
+                    <select id="primary-tech" name="primary_tech" class="form-control" required>
+                      <option value="">-- Select Technology --</option>
+                      <option value="Java" selected>Java</option>
+                      <option value="Python">Python</option>
+                      <option value="Testing">Testing</option>
+                      <option value="Data Analytics">Data Analytics</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="skill-level">Skill Level</label>
+                    <select id="skill-level" name="skill_level" class="form-control">
+                      <option value="Basic">Basic</option>
+                      <option value="Intermediate" selected>Intermediate</option>
+                      <option value="Advanced">Advanced</option>
+                    </select>
+                  </div>
+                  <div class="form-group full-width">
+                    <label for="secondary-skills">Secondary Skills</label>
+                    <input type="text" id="secondary-skills" name="secondary_skills" class="form-control" value="SQL, OOP">
+                    <span class="helper-text">Separate multiple skills with commas (e.g., SQL, OOP, Git).</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-section">
+                <h3 class="form-section-title">Placement Preferences</h3>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="current-location">Current Location</label>
+                    <input type="text" id="current-location" name="current_location" class="form-control" value="Pune">
+                  </div>
+                  <div class="form-group">
+                    <label for="preferred-location">Preferred Location</label>
+                    <input type="text" id="preferred-location" name="preferred_location" class="form-control" value="Pune">
+                  </div>
+                  <div class="form-group">
+                    <label for="profile-status">Profile Status <span class="required-mark">*</span></label>
+                    <select id="profile-status" name="profile_status" class="form-control" required>
+                      <option value="ACTIVE" selected>ACTIVE</option>
+                      <option value="INACTIVE">INACTIVE</option>
+                      <option value="ON_HOLD">ON_HOLD</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <a href="candidates.html" class="btn btn-primary">Save</a>
+                <a href="candidates.html" class="btn btn-primary">Update</a>
+                <a href="candidates.html" class="btn btn-secondary">Cancel</a>
+              </div>
+            </form>
+          </section>
+
+          <section class="validation-preview" aria-labelledby="cand-validation-title">
+            <div class="validation-preview-header" id="cand-validation-title">
+              Validation preview (prototype only)
+            </div>
+            <p class="helper-text mb-md">The main form above is pre-filled with valid sample data. Below are example invalid field states demonstrated by this screen:</p>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="err-name">Full Name (empty example)</label>
+                <input type="text" id="err-name" class="form-control is-invalid" value="" placeholder="Required" readonly>
+                <span class="field-error">Please enter candidate name.</span>
+              </div>
+              <div class="form-group">
+                <label for="err-email">Email (invalid format example)</label>
+                <input type="email" id="err-email" class="form-control is-invalid" value="rahul.patil-demo" readonly>
+                <span class="field-error">Enter a valid email address.</span>
+              </div>
+              <div class="form-group">
+                <label for="err-mobile">Mobile (length example)</label>
+                <input type="text" id="err-mobile" class="form-control is-invalid" value="98765" readonly>
+                <span class="field-error">Mobile number must contain 10 digits.</span>
+              </div>
+              <div class="form-group">
+                <label for="err-pct">Percentage (out-of-range example)</label>
+                <input type="number" id="err-pct" class="form-control is-invalid" value="105" readonly>
+                <span class="field-error">Percentage must be between 0 and 100.</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
