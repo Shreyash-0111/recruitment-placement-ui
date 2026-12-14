@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placement Process | Recruitment &amp; Placement Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-wrap">
+        <img src="images/logo.png" alt="Kiran Academy Logo" class="brand-logo">
+        <div>
+          <div class="system-title">Recruitment &amp; Placement Management System</div>
+          <span class="system-subtitle">Kiran Academy</span>
+        </div>
+      </div>
+      <div class="header-user">
+        <div class="user-info">
+          <div class="user-name">recruiter@demo.com</div>
+        </div>
+        <span class="role-pill">Recruiter</span>
+        <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="app-sidebar" aria-label="Main navigation">
+        <ul class="sidebar-nav">
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+          <li><a href="candidates.html" class="nav-link">Candidates</a></li>
+          <li><a href="companies.html" class="nav-link">Companies</a></li>
+          <li><a href="jobs.html" class="nav-link">Jobs</a></li>
+          <li><a href="applications.html" class="nav-link">Applications</a></li>
+          <li><a href="interviews.html" class="nav-link">Interviews</a></li>
+          <li><a href="placement-process.html" class="nav-link active" aria-current="page">Placement Process</a></li>
+          <li><a href="reports.html" class="nav-link">Reports</a></li>
+        </ul>
+        <div class="sidebar-footer">
+          <ul class="sidebar-nav">
+            <li><a href="login.html" class="nav-link">Logout</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="app-main">
+        <div class="container-inner">
+          <div class="page-header">
+            <div>
+              <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="dashboard.html">Home</a> <span>/</span> <strong>Placement Process</strong>
+              </nav>
+              <h1>Selection, Offer &amp; Placement Process</h1>
+              <p class="text-muted">Post-interview decisioning, offer management, joining, and placement confirmation.</p>
+            </div>
+            <div class="page-actions">
+              <a href="candidate-details.html" class="btn btn-outline">Candidate Profile</a>
+              <a href="reports.html" class="btn btn-primary">View Reports</a>
+            </div>
+          </div>
+
+          <section class="summary-banner" aria-label="Candidate and Job Summary Banner">
+            <div>
+              <div class="summary-banner-title">Rahul Patil | SELECTED | Java Developer</div>
+              <div class="summary-banner-meta">
+                <span>Interview: <strong>INT1004</strong> (TCS | JOB-2026-002)</span>
+                <span>Offer: <strong>OFF1001</strong> | <strong>5.2 LPA</strong></span>
+                <span>Offer Date: <strong>28-Oct-2026</strong></span>
+                <span>Joining: <strong>01-Dec-2026</strong> (Awaiting joining)</span>
+              </div>
+            </div>
+            <div class="btn-group">
+              <span class="badge badge-success">SELECTED</span>
+              <span class="badge badge-success">Offer ACCEPTED</span>
+            </div>
+          </section>
+
+          <section class="card" aria-label="Placement Process Workflow Tabs">
+            <div class="tabs-container">
+              <input type="radio" name="process-tab" id="tab-feedback" class="tab-input" checked>
+              <input type="radio" name="process-tab" id="tab-offer" class="tab-input">
+              <input type="radio" name="process-tab" id="tab-joining" class="tab-input">
+
+              <div class="tab-nav" role="tablist">
+                <label for="tab-feedback" class="tab-label">Tab 1: Interview Feedback</label>
+                <label for="tab-offer" class="tab-label">Tab 2: Offer Details</label>
+                <label for="tab-joining" class="tab-label">Tab 3: Joining / Placement</label>
+              </div>
+
+              <div class="tab-panels">
+                <!-- Tab 1: Interview Feedback -->
+                <div id="panel-feedback" class="tab-panel">
+                  <h2 class="mb-md">Interview Feedback (INT1004 — TCS Technical Round)</h2>
+                  <form action="placement-process.html" method="get">
+                    <div class="form-grid">
+                      <div class="form-group">
+                        <label for="tech-rating">Technical Rating (1–5)</label>
+                        <select id="tech-rating" name="tech_rating" class="form-control">
+                          <option value="1">1</option>
+                          <option value="2">2</option>
+                          <option value="3">3</option>
+                          <option value="4" selected>4</option>
+                          <option value="5">5</option>
+                        </select>
+                      </div>
+                      <div class="form-group">
+                        <label for="comm-rating">Communication Rating (1–5)</label>
+                        <select id="comm-rating" name="comm_rating" class="form-control">
+                          <option value="1">1</option>
+                          <option value="2">2</option>
+                          <option value="3">3</option>
+                          <option value="4" selected>4</option>
+                          <option value="5">5</option>
+                        </select>
+                      </div>
+                      <div class="form-group">
+                        <label for="ps-rating">Problem Solving Rating (1–5)</label>
+                        <select id="ps-rating" name="ps_rating" class="form-control">
+                          <option value="1">1</option>
+                          <option value="2">2</option>
+                          <option value="3">3</option>
+                          <option value="4">4</option>
+                          <option value="5" selected>5</option>
+                        </select>
+                      </div>
+                      <div class="form-group">
+                        <label for="overall-rating">Overall Rating (1–5)</label>
+                        <select id="overall-rating" name="overall_rating" class="form-control">
+                          <option value="1">1</option>
+                          <option value="2">2</option>
+                          <option value="3">3</option>
+                          <option value="4" selected>4</option>
+                          <option value="5">5</option>
+                        </select>
+                      </div>
+                      <div class="form-group">
+                        <label for="interview-result">Interview Result <span class="required-mark">*</span></label>
+                        <select id="interview-result" name="interview_result" class="form-control" required>
+                          <option value="NEXT_ROUND">NEXT_ROUND</option>
+                          <option value="SELECTED" selected>SELECTED</option>
+                          <option value="REJECTED">REJECTED</option>
+                          <option value="ON_HOLD">ON_HOLD</option>
+                        </select>
+                      </div>
+                      <div class="form-group full-width">
+                        <label for="feedback-remarks">Feedback Remarks</label>
+                        <textarea id="feedback-remarks" name="remarks" class="form-control">Strong core Java fundamentals, clear SQL queries, and confident problem-solving approach during technical interview INT1004 on 21-Oct-2026.</textarea>
+                      </div>
+                    </div>
+                    <div class="form-actions">
+                      <button type="submit" class="btn btn-primary">Save Feedback</button>
+                    </div>
+                  </form>
+                </div>
+
+                <!-- Tab 2: Offer Details -->
+                <div id="panel-offer" class="tab-panel">
+                  <h2 class="mb-md">Offer Details (OFF1001 — TCS JOB-2026-002)</h2>
+                  <form action="placement-process.html" method="get">
+                    <div class="form-grid">
+                      <div class="form-group">
+                        <label for="offer-designation">Designation</label>
+                        <input type="text" id="offer-designation" name="designation" class="form-control" value="Java Developer">
+                      </div>
+                      <div class="form-group">
+                        <label for="offer-package">Offered Package (LPA)</label>
+                        <input type="number" id="offer-package" name="package" class="form-control" value="5.2" step="0.1" min="0">
+                      </div>
+                      <div class="form-group">
+                        <label for="offer-date">Offer Date</label>
+                        <input type="date" id="offer-date" name="offer_date" class="form-control" value="2026-10-28">
+                      </div>
+                      <div class="form-group">
+                        <label for="expected-joining">Expected Joining Date</label>
+                        <input type="date" id="expected-joining" name="expected_joining" class="form-control" value="2026-12-01">
+                      </div>
+                      <div class="form-group">
+                        <label for="offer-status">Offer Status</label>
+                        <select id="offer-status" name="offer_status" class="form-control">
+                          <option value="OFFERED">OFFERED</option>
+                          <option value="ACCEPTED" selected>ACCEPTED</option>
+                          <option value="REJECTED">REJECTED</option>
+                          <option value="EXPIRED">EXPIRED</option>
+                          <option value="WITHDRAWN">WITHDRAWN</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="form-actions">
+                      <button type="submit" class="btn btn-primary">Create Offer</button>
+                      <button type="submit" class="btn btn-outline">Update Offer Status</button>
+                    </div>
+                  </form>
+                </div>
+
+                <!-- Tab 3: Joining / Placement -->
+                <div id="panel-joining" class="tab-panel">
+                  <h2 class="mb-md">Joining &amp; Placement Confirmation</h2>
+                  <form action="placement-process.html" method="get">
+                    <div class="form-grid">
+                      <div class="form-group">
+                        <label for="actual-joining">Actual Joining Date</label>
+                        <input type="date" id="actual-joining" name="actual_joining" class="form-control">
+                        <span class="helper-text">Expected joining: 01-Dec-2026 (currently awaiting joining as of 02-Nov-2026).</span>
+                      </div>
+                      <div class="form-group">
+                        <label for="joining-status">Joining Status</label>
+                        <select id="joining-status" name="joining_status" class="form-control">
+                          <option value="" selected>- (Awaiting joining)</option>
+                          <option value="JOINED">JOINED</option>
+                          <option value="NOT_JOINED">NOT_JOINED</option>
+                          <option value="DEFERRED">DEFERRED</option>
+                          <option value="NO_SHOW">NO_SHOW</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="form-actions">
+                      <button type="submit" class="btn btn-primary">Confirm Joining</button>
+                      <button type="submit" class="btn btn-success">Mark Placed</button>
+                      <a href="reports.html" class="btn btn-outline">Reports</a>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="offers-table-title">
+            <div class="card-header">
+              <h2 id="offers-table-title">Offers &amp; Placements Tracking</h2>
+              <span class="text-muted">4 sample offers (as of 02-Nov-2026)</span>
+            </div>
+            <div class="table-wrapper">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Offer ID</th>
+                    <th>Candidate</th>
+                    <th>Company</th>
+                    <th>Job Code</th>
+                    <th>Designation</th>
+                    <th>Package</th>
+                    <th>Offer Date</th>
+                    <th>Offer Status</th>
+                    <th>Joining Date</th>
+                    <th>Joining Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>OFF1001</td>
+                    <td><a href="candidate-details.html">Rahul Patil</a></td>
+                    <td>TCS</td>
+                    <td>JOB-2026-002</td>
+                    <td>Java Developer</td>
+                    <td>5.2 LPA</td>
+                    <td>28-Oct-2026</td>
+                    <td><span class="badge badge-success">ACCEPTED</span></td>
+                    <td>Expected: 01-Dec-2026</td>
+                    <td>- (Awaiting joining)</td>
+                  </tr>
+                  <tr>
+                    <td>OFF1002</td>
+                    <td>Sneha Kulkarni</td>
+                    <td>Wipro</td>
+                    <td>JOB-2026-003</td>
+                    <td>Python Data Analyst</td>
+                    <td>4.8 LPA</td>
+                    <td>28-Sep-2026</td>
+                    <td><span class="badge badge-success">ACCEPTED</span></td>
+                    <td>15-Oct-2026</td>
+                    <td><span class="badge badge-success">JOINED</span></td>
+                  </tr>
+                  <tr>
+                    <td>OFF1003</td>
+                    <td>Priya Sharma</td>
+                    <td>TechNova Labs</td>
+                    <td>JOB-2026-005</td>
+                    <td>Junior Data Analyst</td>
+                    <td>3.4 LPA</td>
+                    <td>02-Oct-2026</td>
+                    <td><span class="badge badge-success">ACCEPTED</span></td>
+                    <td>20-Oct-2026</td>
+                    <td><span class="badge badge-success">JOINED</span></td>
+                  </tr>
+                  <tr>
+                    <td>OFF1004</td>
+                    <td>Siddharth Nair</td>
+                    <td>TCS</td>
+                    <td>JOB-2026-002</td>
+                    <td>Java Developer</td>
+                    <td>5.5 LPA</td>
+                    <td>10-Oct-2026</td>
+                    <td><span class="badge badge-success">ACCEPTED</span></td>
+                    <td>30-Oct-2026</td>
+                    <td><span class="badge badge-success">JOINED</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
