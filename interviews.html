@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interviews | Recruitment &amp; Placement Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-wrap">
+        <img src="images/logo.png" alt="Kiran Academy Logo" class="brand-logo">
+        <div>
+          <div class="system-title">Recruitment &amp; Placement Management System</div>
+          <span class="system-subtitle">Kiran Academy</span>
+        </div>
+      </div>
+      <div class="header-user">
+        <div class="user-info">
+          <div class="user-name">recruiter@demo.com</div>
+        </div>
+        <span class="role-pill">Recruiter</span>
+        <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="app-sidebar" aria-label="Main navigation">
+        <ul class="sidebar-nav">
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+          <li><a href="candidates.html" class="nav-link">Candidates</a></li>
+          <li><a href="companies.html" class="nav-link">Companies</a></li>
+          <li><a href="jobs.html" class="nav-link">Jobs</a></li>
+          <li><a href="applications.html" class="nav-link">Applications</a></li>
+          <li><a href="interviews.html" class="nav-link active" aria-current="page">Interviews</a></li>
+          <li><a href="placement-process.html" class="nav-link">Placement Process</a></li>
+          <li><a href="reports.html" class="nav-link">Reports</a></li>
+        </ul>
+        <div class="sidebar-footer">
+          <ul class="sidebar-nav">
+            <li><a href="login.html" class="nav-link">Logout</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="app-main">
+        <div class="container-inner">
+          <div class="page-header">
+            <div>
+              <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="dashboard.html">Home</a> <span>/</span> <strong>Interviews</strong>
+              </nav>
+              <h1>Interviews</h1>
+              <p class="text-muted">Schedule interview rounds and track interview status as of 02-Nov-2026.</p>
+            </div>
+            <div class="page-actions">
+              <a href="placement-process.html" class="btn btn-primary">Go to Placement Process</a>
+            </div>
+          </div>
+
+          <section class="kpi-grid" aria-label="Today and Upcoming Interview Cards">
+            <div class="kpi-card kpi-warn">
+              <div class="kpi-label">Interviews Today</div>
+              <div class="kpi-value">14</div>
+              <div class="kpi-sub">Scheduled across all batches</div>
+            </div>
+            <div class="kpi-card kpi-info">
+              <div class="kpi-label">Upcoming (Sample)</div>
+              <div class="kpi-value">3</div>
+              <div class="kpi-sub">INT1005, INT1006, INT1008</div>
+            </div>
+            <div class="kpi-card kpi-success">
+              <div class="kpi-label">Completed (Sample)</div>
+              <div class="kpi-value">4</div>
+              <div class="kpi-sub">Ready for feedback / offer</div>
+            </div>
+            <div class="kpi-card kpi-neutral">
+              <div class="kpi-label">No Show / Cancelled</div>
+              <div class="kpi-value">2</div>
+              <div class="kpi-sub">1 NO_SHOW, 1 CANCELLED</div>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="schedule-form-title">
+            <div class="card-header">
+              <h2 id="schedule-form-title">Schedule Interview Form</h2>
+              <span class="text-muted">Pre-filled sample: INT1008 Rahul Patil</span>
+            </div>
+            <form action="interviews.html" method="get">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="int-cand">Candidate <span class="required-mark">*</span></label>
+                  <select id="int-cand" name="candidate" class="form-control" required>
+                    <option value="">-- Select Candidate --</option>
+                    <option value="CAN1001" selected>CAN1001 - Rahul Patil</option>
+                    <option value="CAN1003">CAN1003 - Amit Deshmukh</option>
+                    <option value="CAN1006">CAN1006 - Neha Verma</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="int-company">Company <span class="required-mark">*</span></label>
+                  <select id="int-company" name="company" class="form-control" required>
+                    <option value="">-- Select Company --</option>
+                    <option value="COM101" selected>Infosys</option>
+                    <option value="COM102">TCS</option>
+                    <option value="COM103">Wipro</option>
+                    <option value="COM104">Capgemini</option>
+                    <option value="COM105">TechNova Labs</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="int-job">Job <span class="required-mark">*</span></label>
+                  <select id="int-job" name="job" class="form-control" required>
+                    <option value="">-- Select Job --</option>
+                    <option value="JOB-2026-001" selected>JOB-2026-001 - Associate Java Developer</option>
+                    <option value="JOB-2026-002">JOB-2026-002 - Java Developer</option>
+                    <option value="JOB-2026-003">JOB-2026-003 - Python Data Analyst</option>
+                    <option value="JOB-2026-004">JOB-2026-004 - QA Automation Engineer</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="int-round">Interview Round <span class="required-mark">*</span></label>
+                  <select id="int-round" name="round" class="form-control" required>
+                    <option value="Aptitude">Aptitude</option>
+                    <option value="Technical" selected>Technical</option>
+                    <option value="Managerial">Managerial</option>
+                    <option value="HR">HR</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="int-date">Interview Date <span class="required-mark">*</span></label>
+                  <input type="date" id="int-date" name="interview_date" class="form-control" value="2026-11-03" required>
+                </div>
+                <div class="form-group">
+                  <label for="int-time">Interview Time <span class="required-mark">*</span></label>
+                  <input type="time" id="int-time" name="interview_time" class="form-control" value="11:30" required>
+                </div>
+                <div class="form-group">
+                  <label for="int-mode">Mode <span class="required-mark">*</span></label>
+                  <select id="int-mode" name="mode" class="form-control" required>
+                    <option value="ONLINE" selected>ONLINE</option>
+                    <option value="OFFLINE">OFFLINE</option>
+                    <option value="TELEPHONIC">TELEPHONIC</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="int-interviewer">Interviewer Name</label>
+                  <input type="text" id="int-interviewer" name="interviewer" class="form-control" value="Pradeep Kulkarni">
+                </div>
+              </div>
+              <div class="form-actions mt-md">
+                <button type="submit" class="btn btn-primary">Schedule</button>
+                <button type="button" class="btn btn-outline">Reschedule</button>
+                <button type="reset" class="btn btn-secondary">Reset</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="validation-preview" aria-labelledby="int-validation-title">
+            <div class="validation-preview-header" id="int-validation-title">
+              Validation preview (prototype only)
+            </div>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="err-int-date">Interview Date (past date example relative to 02-Nov-2026)</label>
+                <input type="date" id="err-int-date" class="form-control is-invalid" value="2026-10-25" readonly>
+                <span class="field-error">Interview date cannot be in the past.</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="int-filter-title">
+            <div class="card-header">
+              <h2 id="int-filter-title">Filter &amp; Interview Schedule</h2>
+            </div>
+            <form action="interviews.html" method="get" class="mb-md">
+              <div class="filter-grid">
+                <div class="form-group">
+                  <label for="f-int-cand">Candidate</label>
+                  <input type="text" id="f-int-cand" name="candidate_filter" class="form-control" placeholder="Search candidate">
+                </div>
+                <div class="form-group">
+                  <label for="f-int-comp">Company</label>
+                  <select id="f-int-comp" name="company_filter" class="form-control">
+                    <option value="">All Companies</option>
+                    <option value="Infosys">Infosys</option>
+                    <option value="TCS">TCS</option>
+                    <option value="Wipro">Wipro</option>
+                    <option value="Capgemini">Capgemini</option>
+                    <option value="TechNova Labs">TechNova Labs</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="f-int-status">Status</label>
+                  <select id="f-int-status" name="status_filter" class="form-control">
+                    <option value="">All Statuses</option>
+                    <option value="SCHEDULED">SCHEDULED</option>
+                    <option value="COMPLETED">COMPLETED</option>
+                    <option value="RESCHEDULED">RESCHEDULED</option>
+                    <option value="NO_SHOW">NO_SHOW</option>
+                    <option value="CANCELLED">CANCELLED</option>
+                  </select>
+                </div>
+              </div>
+              <div class="btn-group mt-sm">
+                <button type="submit" class="btn btn-primary btn-sm">Search</button>
+                <button type="reset" class="btn btn-secondary btn-sm">Reset</button>
+              </div>
+            </form>
+
+            <div class="table-wrapper">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Interview ID</th>
+                    <th>Candidate</th>
+                    <th>Company</th>
+                    <th>Job Code</th>
+                    <th>Round</th>
+                    <th>Date &amp; Time</th>
+                    <th>Mode</th>
+                    <th>Interviewer</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>INT1008</td>
+                    <td><a href="candidate-details.html">Rahul Patil</a></td>
+                    <td>Infosys</td>
+                    <td>JOB-2026-001</td>
+                    <td>Technical</td>
+                    <td>03-Nov-2026 11:30 AM</td>
+                    <td>ONLINE</td>
+                    <td>Pradeep Kulkarni</td>
+                    <td><span class="badge badge-info">SCHEDULED</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="placement-process.html" class="btn btn-primary btn-sm">Add Feedback</a>
+                        <button type="button" class="btn btn-outline btn-sm">Reschedule</button>
+                        <button type="button" class="btn btn-danger btn-sm">Mark No Show</button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>INT1005</td>
+                    <td>Amit Deshmukh</td>
+                    <td>Capgemini</td>
+                    <td>JOB-2026-004</td>
+                    <td>Aptitude</td>
+                    <td>04-Nov-2026 10:30 AM</td>
+                    <td>ONLINE</td>
+                    <td>Neha Joshi</td>
+                    <td><span class="badge badge-info">SCHEDULED</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="placement-process.html" class="btn btn-primary btn-sm">Add Feedback</a>
+                        <button type="button" class="btn btn-outline btn-sm">Reschedule</button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>INT1006</td>
+                    <td>Neha Verma</td>
+                    <td>Wipro</td>
+                    <td>JOB-2026-003</td>
+                    <td>Technical</td>
+                    <td>05-Nov-2026 03:00 PM</td>
+                    <td>TELEPHONIC</td>
+                    <td>Arjun Menon</td>
+                    <td><span class="badge badge-warn">RESCHEDULED</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="placement-process.html" class="btn btn-primary btn-sm">Add Feedback</a>
+                        <button type="button" class="btn btn-danger btn-sm">Mark No Show</button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>INT1004</td>
+                    <td><a href="candidate-details.html">Rahul Patil</a></td>
+                    <td>TCS</td>
+                    <td>JOB-2026-002</td>
+                    <td>Technical</td>
+                    <td>21-Oct-2026 11:00 AM</td>
+                    <td>ONLINE</td>
+                    <td>Sanjay Kulkarni</td>
+                    <td><span class="badge badge-success">COMPLETED</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="placement-process.html" class="btn btn-outline btn-sm">View Feedback</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>INT1009</td>
+                    <td>Siddharth Nair</td>
+                    <td>TCS</td>
+                    <td>JOB-2026-002</td>
+                    <td>Technical</td>
+                    <td>05-Oct-2026 11:00 AM</td>
+                    <td>ONLINE</td>
+                    <td>Sanjay Kulkarni</td>
+                    <td><span class="badge badge-success">COMPLETED</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="placement-process.html" class="btn btn-outline btn-sm">View Feedback</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>INT1002</td>
+                    <td>Priya Sharma</td>
+                    <td>TechNova Labs</td>
+                    <td>JOB-2026-005</td>
+                    <td>Technical</td>
+                    <td>28-Sep-2026 02:00 PM</td>
+                    <td>OFFLINE</td>
+                    <td>Vikram Rao</td>
+                    <td><span class="badge badge-success">COMPLETED</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="placement-process.html" class="btn btn-outline btn-sm">View Feedback</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>INT1001</td>
+                    <td>Sneha Kulkarni</td>
+                    <td>Wipro</td>
+                    <td>JOB-2026-003</td>
+                    <td>HR</td>
+                    <td>22-Sep-2026 10:00 AM</td>
+                    <td>ONLINE</td>
+                    <td>Meera Nair</td>
+                    <td><span class="badge badge-success">COMPLETED</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="placement-process.html" class="btn btn-outline btn-sm">View Feedback</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>INT1003</td>
+                    <td>Karan More</td>
+                    <td>TechNova Labs</td>
+                    <td>JOB-2026-005</td>
+                    <td>Aptitude</td>
+                    <td>26-Oct-2026 10:00 AM</td>
+                    <td>OFFLINE</td>
+                    <td>Vikram Rao</td>
+                    <td><span class="badge badge-danger">NO_SHOW</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <button type="button" class="btn btn-outline btn-sm">Reschedule</button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>INT1007</td>
+                    <td>Pooja Chavan</td>
+                    <td>Infosys</td>
+                    <td>JOB-2026-006</td>
+                    <td>Aptitude</td>
+                    <td>29-Oct-2026 09:30 AM</td>
+                    <td>OFFLINE</td>
+                    <td>Rajesh Kale</td>
+                    <td><span class="badge badge-neutral">CANCELLED</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">Candidate Profile</a>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

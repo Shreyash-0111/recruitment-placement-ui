@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candidate List | Recruitment &amp; Placement Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-wrap">
+        <img src="images/logo.png" alt="Kiran Academy Logo" class="brand-logo">
+        <div>
+          <div class="system-title">Recruitment &amp; Placement Management System</div>
+          <span class="system-subtitle">Kiran Academy</span>
+        </div>
+      </div>
+      <div class="header-user">
+        <div class="user-info">
+          <div class="user-name">recruiter@demo.com</div>
+        </div>
+        <span class="role-pill">Recruiter</span>
+        <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="app-sidebar" aria-label="Main navigation">
+        <ul class="sidebar-nav">
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+          <li><a href="candidates.html" class="nav-link active" aria-current="page">Candidates</a></li>
+          <li><a href="companies.html" class="nav-link">Companies</a></li>
+          <li><a href="jobs.html" class="nav-link">Jobs</a></li>
+          <li><a href="applications.html" class="nav-link">Applications</a></li>
+          <li><a href="interviews.html" class="nav-link">Interviews</a></li>
+          <li><a href="placement-process.html" class="nav-link">Placement Process</a></li>
+          <li><a href="reports.html" class="nav-link">Reports</a></li>
+        </ul>
+        <div class="sidebar-footer">
+          <ul class="sidebar-nav">
+            <li><a href="login.html" class="nav-link">Logout</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="app-main">
+        <div class="container-inner">
+          <div class="page-header">
+            <div>
+              <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="dashboard.html">Home</a> <span>/</span> <strong>Candidates</strong>
+              </nav>
+              <h1>Candidate List</h1>
+              <p class="text-muted">Search, filter, and browse candidate profiles.</p>
+            </div>
+            <div class="page-actions">
+              <a href="candidate-form.html" class="btn btn-primary">+ Add Candidate</a>
+            </div>
+          </div>
+
+          <section class="card" aria-labelledby="filter-candidates-title">
+            <div class="card-header">
+              <h2 id="filter-candidates-title">Filter Candidates</h2>
+            </div>
+            <form action="candidates.html" method="get">
+              <div class="filter-grid">
+                <div class="form-group">
+                  <label for="cand-id">Candidate ID</label>
+                  <input type="text" id="cand-id" name="cand_id" class="form-control" placeholder="e.g. CAN1001">
+                </div>
+                <div class="form-group">
+                  <label for="cand-name">Candidate Name</label>
+                  <input type="text" id="cand-name" name="cand_name" class="form-control" placeholder="Search by name">
+                </div>
+                <div class="form-group">
+                  <label for="cand-mobile">Mobile</label>
+                  <input type="text" id="cand-mobile" name="mobile" class="form-control" placeholder="10-digit mobile">
+                </div>
+                <div class="form-group">
+                  <label for="cand-email">Email</label>
+                  <input type="text" id="cand-email" name="email" class="form-control" placeholder="Search by email">
+                </div>
+                <div class="form-group">
+                  <label for="cand-tech">Technology</label>
+                  <select id="cand-tech" name="technology" class="form-control">
+                    <option value="">All Technologies</option>
+                    <option value="Java">Java</option>
+                    <option value="Python">Python</option>
+                    <option value="Testing">Testing</option>
+                    <option value="Data Analytics">Data Analytics</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="cand-year">Passing Year</label>
+                  <select id="cand-year" name="passing_year" class="form-control">
+                    <option value="">All Years</option>
+                    <option value="2026">2026</option>
+                    <option value="2025">2025</option>
+                    <option value="2024">2024</option>
+                    <option value="2023">2023</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="cand-qual">Qualification</label>
+                  <select id="cand-qual" name="qualification" class="form-control">
+                    <option value="">All Qualifications</option>
+                    <option value="BE">BE</option>
+                    <option value="BTech">BTech</option>
+                    <option value="MCA">MCA</option>
+                    <option value="BSc">BSc</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="cand-status">Placement Status</label>
+                  <select id="cand-status" name="status" class="form-control">
+                    <option value="">All Statuses</option>
+                    <option value="ACTIVE">ACTIVE</option>
+                    <option value="PLACED">PLACED</option>
+                    <option value="ON_HOLD">ON_HOLD</option>
+                    <option value="INACTIVE">INACTIVE</option>
+                  </select>
+                </div>
+              </div>
+              <div class="btn-group mt-md">
+                <button type="submit" class="btn btn-primary">Search</button>
+                <button type="reset" class="btn btn-secondary">Reset</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="card" aria-labelledby="candidate-results-title">
+            <div class="card-header">
+              <h2 id="candidate-results-title">Candidate Results</h2>
+              <span class="text-muted">Showing 1–10 of 2,450 candidates</span>
+            </div>
+            <div class="table-wrapper">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Candidate ID</th>
+                    <th>Full Name</th>
+                    <th>Mobile</th>
+                    <th>Email</th>
+                    <th>Technology</th>
+                    <th>Qualification</th>
+                    <th>Year</th>
+                    <th>Score</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>CAN1001</td>
+                    <td><a href="candidate-details.html">Rahul Patil</a></td>
+                    <td>9876543210</td>
+                    <td>rahul.patil@demo.com</td>
+                    <td>Java</td>
+                    <td>BE</td>
+                    <td>2025</td>
+                    <td>68%</td>
+                    <td><span class="badge badge-success">ACTIVE</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View</a>
+                        <a href="candidate-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>CAN1002</td>
+                    <td>Sneha Kulkarni</td>
+                    <td>9876501122</td>
+                    <td>sneha.kulkarni@demo.com</td>
+                    <td>Python</td>
+                    <td>BTech</td>
+                    <td>2025</td>
+                    <td>76%</td>
+                    <td><span class="badge badge-success">PLACED</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View</a>
+                        <a href="candidate-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>CAN1003</td>
+                    <td>Amit Deshmukh</td>
+                    <td>9823011223</td>
+                    <td>amit.deshmukh@demo.com</td>
+                    <td>Testing</td>
+                    <td>MCA</td>
+                    <td>2024</td>
+                    <td>71%</td>
+                    <td><span class="badge badge-success">ACTIVE</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View</a>
+                        <a href="candidate-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>CAN1004</td>
+                    <td>Priya Sharma</td>
+                    <td>9890123456</td>
+                    <td>priya.sharma@demo.com</td>
+                    <td>Data Analytics</td>
+                    <td>BE</td>
+                    <td>2025</td>
+                    <td>74%</td>
+                    <td><span class="badge badge-success">PLACED</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View</a>
+                        <a href="candidate-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>CAN1005</td>
+                    <td>Rohan Joshi</td>
+                    <td>9765432109</td>
+                    <td>rohan.joshi@demo.com</td>
+                    <td>Java</td>
+                    <td>BSc</td>
+                    <td>2024</td>
+                    <td>55%</td>
+                    <td><span class="badge badge-success">ACTIVE</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View</a>
+                        <a href="candidate-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>CAN1006</td>
+                    <td>Neha Verma</td>
+                    <td>9811223344</td>
+                    <td>neha.verma@demo.com</td>
+                    <td>Python</td>
+                    <td>BTech</td>
+                    <td>2026</td>
+                    <td>82%</td>
+                    <td><span class="badge badge-success">ACTIVE</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View</a>
+                        <a href="candidate-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>CAN1007</td>
+                    <td>Siddharth Nair</td>
+                    <td>9845612378</td>
+                    <td>siddharth.nair@demo.com</td>
+                    <td>Java</td>
+                    <td>MCA</td>
+                    <td>2025</td>
+                    <td>69%</td>
+                    <td><span class="badge badge-success">PLACED</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View</a>
+                        <a href="candidate-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>CAN1008</td>
+                    <td>Pooja Chavan</td>
+                    <td>9860112233</td>
+                    <td>pooja.chavan@demo.com</td>
+                    <td>Testing</td>
+                    <td>BE</td>
+                    <td>2024</td>
+                    <td>64%</td>
+                    <td><span class="badge badge-warn">ON_HOLD</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View</a>
+                        <a href="candidate-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>CAN1009</td>
+                    <td>Karan More</td>
+                    <td>9922334455</td>
+                    <td>karan.more@demo.com</td>
+                    <td>Data Analytics</td>
+                    <td>BSc</td>
+                    <td>2025</td>
+                    <td>61%</td>
+                    <td><span class="badge badge-success">ACTIVE</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View</a>
+                        <a href="candidate-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>CAN1010</td>
+                    <td>Anjali Pawar</td>
+                    <td>9730112233</td>
+                    <td>anjali.pawar@demo.com</td>
+                    <td>Testing</td>
+                    <td>BTech</td>
+                    <td>2023</td>
+                    <td>58%</td>
+                    <td><span class="badge badge-neutral">INACTIVE</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="candidate-details.html" class="btn btn-outline btn-sm">View</a>
+                        <a href="candidate-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <nav class="pagination" aria-label="Candidate pagination">
+              <span class="page-info">Page 1 of 245</span>
+              <div class="page-links">
+                <a href="#prev" class="page-link disabled">Previous</a>
+                <a href="#page1" class="page-link active">1</a>
+                <a href="#page2" class="page-link">2</a>
+                <a href="#page3" class="page-link">3</a>
+                <a href="#next" class="page-link">Next</a>
+              </div>
+            </nav>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

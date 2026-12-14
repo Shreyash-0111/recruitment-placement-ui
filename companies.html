@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Companies | Recruitment &amp; Placement Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-wrap">
+        <img src="images/logo.png" alt="Kiran Academy Logo" class="brand-logo">
+        <div>
+          <div class="system-title">Recruitment &amp; Placement Management System</div>
+          <span class="system-subtitle">Kiran Academy</span>
+        </div>
+      </div>
+      <div class="header-user">
+        <div class="user-info">
+          <div class="user-name">recruiter@demo.com</div>
+        </div>
+        <span class="role-pill">Recruiter</span>
+        <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="app-sidebar" aria-label="Main navigation">
+        <ul class="sidebar-nav">
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+          <li><a href="candidates.html" class="nav-link">Candidates</a></li>
+          <li><a href="companies.html" class="nav-link active" aria-current="page">Companies</a></li>
+          <li><a href="jobs.html" class="nav-link">Jobs</a></li>
+          <li><a href="applications.html" class="nav-link">Applications</a></li>
+          <li><a href="interviews.html" class="nav-link">Interviews</a></li>
+          <li><a href="placement-process.html" class="nav-link">Placement Process</a></li>
+          <li><a href="reports.html" class="nav-link">Reports</a></li>
+        </ul>
+        <div class="sidebar-footer">
+          <ul class="sidebar-nav">
+            <li><a href="login.html" class="nav-link">Logout</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="app-main">
+        <div class="container-inner">
+          <div class="page-header">
+            <div>
+              <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="dashboard.html">Home</a> <span>/</span> <strong>Companies</strong>
+              </nav>
+              <h1>Companies</h1>
+              <p class="text-muted">Maintain and display employer and partner company information.</p>
+            </div>
+            <div class="page-actions">
+              <a href="#company-form" class="btn btn-primary">+ Add Company</a>
+            </div>
+          </div>
+
+          <section class="card" aria-labelledby="company-filter-title">
+            <div class="card-header">
+              <h2 id="company-filter-title">Search / Filter Companies</h2>
+            </div>
+            <form action="companies.html" method="get">
+              <div class="filter-grid">
+                <div class="form-group">
+                  <label for="filter-company">Company Name</label>
+                  <input type="text" id="filter-company" name="company_name" class="form-control" placeholder="e.g. Infosys">
+                </div>
+                <div class="form-group">
+                  <label for="filter-industry">Industry</label>
+                  <select id="filter-industry" name="industry" class="form-control">
+                    <option value="">All Industries</option>
+                    <option value="IT Services">IT Services</option>
+                    <option value="Consulting">Consulting</option>
+                    <option value="FinTech">FinTech</option>
+                    <option value="Data & BI">Data &amp; BI</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="filter-location">Location</label>
+                  <input type="text" id="filter-location" name="location" class="form-control" placeholder="e.g. Pune">
+                </div>
+                <div class="form-group">
+                  <label for="filter-type">Company Type</label>
+                  <select id="filter-type" name="company_type" class="form-control">
+                    <option value="">All Types</option>
+                    <option value="MNC">MNC</option>
+                    <option value="Startup">Startup</option>
+                    <option value="Mid-size">Mid-size</option>
+                    <option value="Consultancy">Consultancy</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="filter-status">Status</label>
+                  <select id="filter-status" name="status" class="form-control">
+                    <option value="">All Statuses</option>
+                    <option value="ACTIVE">ACTIVE</option>
+                    <option value="INACTIVE">INACTIVE</option>
+                  </select>
+                </div>
+              </div>
+              <div class="btn-group mt-md">
+                <button type="submit" class="btn btn-primary">Search</button>
+                <button type="reset" class="btn btn-secondary">Reset</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="card" aria-labelledby="company-list-title">
+            <div class="card-header">
+              <h2 id="company-list-title">Company Master List</h2>
+              <span class="text-muted">Showing 1–6 of 85 partner companies</span>
+            </div>
+            <div class="table-wrapper">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Company ID</th>
+                    <th>Company Name</th>
+                    <th>Industry</th>
+                    <th>Location</th>
+                    <th>Type</th>
+                    <th>HR Contact</th>
+                    <th>HR Email</th>
+                    <th>Status</th>
+                    <th>Open Jobs</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>COM101</td>
+                    <td><strong>Infosys</strong></td>
+                    <td>IT Services</td>
+                    <td>Pune</td>
+                    <td>MNC</td>
+                    <td>Rahul Sharma</td>
+                    <td>hr.pune@infosys-demo.com</td>
+                    <td><span class="badge badge-success">ACTIVE</span></td>
+                    <td><a href="jobs.html" class="badge badge-info">4 Open Jobs</a></td>
+                    <td><a href="#company-form" class="btn btn-secondary btn-sm">Edit</a></td>
+                  </tr>
+                  <tr>
+                    <td>COM102</td>
+                    <td><strong>TCS</strong></td>
+                    <td>IT Services</td>
+                    <td>Pune</td>
+                    <td>MNC</td>
+                    <td>Sneha Deshmukh</td>
+                    <td>careers@tcs-demo.com</td>
+                    <td><span class="badge badge-success">ACTIVE</span></td>
+                    <td><a href="jobs.html" class="badge badge-info">6 Open Jobs</a></td>
+                    <td><a href="#company-form" class="btn btn-secondary btn-sm">Edit</a></td>
+                  </tr>
+                  <tr>
+                    <td>COM103</td>
+                    <td><strong>Wipro</strong></td>
+                    <td>IT Services</td>
+                    <td>Bengaluru</td>
+                    <td>MNC</td>
+                    <td>Amit Kulkarni</td>
+                    <td>talent@wipro-demo.com</td>
+                    <td><span class="badge badge-success">ACTIVE</span></td>
+                    <td><a href="jobs.html" class="badge badge-info">3 Open Jobs</a></td>
+                    <td><a href="#company-form" class="btn btn-secondary btn-sm">Edit</a></td>
+                  </tr>
+                  <tr>
+                    <td>COM104</td>
+                    <td><strong>Capgemini</strong></td>
+                    <td>Consulting</td>
+                    <td>Mumbai</td>
+                    <td>MNC</td>
+                    <td>Neha Joshi</td>
+                    <td>hiring@capgemini-demo.com</td>
+                    <td><span class="badge badge-success">ACTIVE</span></td>
+                    <td><a href="jobs.html" class="badge badge-info">2 Open Jobs</a></td>
+                    <td><a href="#company-form" class="btn btn-secondary btn-sm">Edit</a></td>
+                  </tr>
+                  <tr>
+                    <td>COM105</td>
+                    <td><strong>TechNova Labs</strong></td>
+                    <td>FinTech</td>
+                    <td>Pune</td>
+                    <td>Startup</td>
+                    <td>Vikram Rao</td>
+                    <td>hr@technova-demo.com</td>
+                    <td><span class="badge badge-success">ACTIVE</span></td>
+                    <td><a href="jobs.html" class="badge badge-info">1 Open Job</a></td>
+                    <td><a href="#company-form" class="btn btn-secondary btn-sm">Edit</a></td>
+                  </tr>
+                  <tr>
+                    <td>COM106</td>
+                    <td><strong>Apex Analytics</strong></td>
+                    <td>Data &amp; BI</td>
+                    <td>Hyderabad</td>
+                    <td>Mid-size</td>
+                    <td>Pooja Mehta</td>
+                    <td>jobs@apex-demo.com</td>
+                    <td><span class="badge badge-neutral">INACTIVE</span></td>
+                    <td><a href="jobs.html" class="badge badge-neutral">0 Open Jobs</a></td>
+                    <td><a href="#company-form" class="btn btn-secondary btn-sm">Edit</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="card" id="company-form" aria-labelledby="company-form-title">
+            <div class="card-header">
+              <h2 id="company-form-title">Add / Edit Company (Inline Form Prototype)</h2>
+              <span class="text-muted">Pre-filled sample: COM101 Infosys</span>
+            </div>
+            <form action="companies.html" method="get">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="company-name">Company Name <span class="required-mark">*</span></label>
+                  <input type="text" id="company-name" name="company_name" class="form-control" value="Infosys" required>
+                </div>
+                <div class="form-group">
+                  <label for="company-industry">Industry <span class="required-mark">*</span></label>
+                  <select id="company-industry" name="industry" class="form-control" required>
+                    <option value="IT Services" selected>IT Services</option>
+                    <option value="Consulting">Consulting</option>
+                    <option value="FinTech">FinTech</option>
+                    <option value="Data & BI">Data &amp; BI</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="company-website">Website</label>
+                  <input type="url" id="company-website" name="website" class="form-control" value="https://www.infosys-demo.example">
+                </div>
+                <div class="form-group">
+                  <label for="company-location">Location <span class="required-mark">*</span></label>
+                  <input type="text" id="company-location" name="location" class="form-control" value="Pune" required>
+                </div>
+                <div class="form-group">
+                  <label for="hr-name">HR Name <span class="required-mark">*</span></label>
+                  <input type="text" id="hr-name" name="hr_name" class="form-control" value="Rahul Sharma" required>
+                </div>
+                <div class="form-group">
+                  <label for="hr-email">HR Email <span class="required-mark">*</span></label>
+                  <input type="email" id="hr-email" name="hr_email" class="form-control" value="hr.pune@infosys-demo.com" required>
+                </div>
+                <div class="form-group">
+                  <label for="hr-mobile">HR Mobile</label>
+                  <input type="text" id="hr-mobile" name="hr_mobile" class="form-control" value="9822011223" maxlength="10">
+                </div>
+                <div class="form-group">
+                  <label for="company-type">Company Type <span class="required-mark">*</span></label>
+                  <select id="company-type" name="company_type" class="form-control" required>
+                    <option value="MNC" selected>MNC</option>
+                    <option value="Startup">Startup</option>
+                    <option value="Mid-size">Mid-size</option>
+                    <option value="Consultancy">Consultancy</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="company-status">Status <span class="required-mark">*</span></label>
+                  <select id="company-status" name="status" class="form-control" required>
+                    <option value="ACTIVE" selected>ACTIVE</option>
+                    <option value="INACTIVE">INACTIVE</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-actions mt-md">
+                <a href="companies.html" class="btn btn-primary">Save</a>
+                <a href="companies.html" class="btn btn-primary">Update</a>
+                <button type="reset" class="btn btn-secondary">Reset</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="validation-preview" aria-labelledby="comp-validation-title">
+            <div class="validation-preview-header" id="comp-validation-title">
+              Validation preview (prototype only)
+            </div>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="err-hr-email">HR Email (invalid format example)</label>
+                <input type="email" id="err-hr-email" class="form-control is-invalid" value="hr-infosys-demo" readonly>
+                <span class="field-error">Enter a valid email address.</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

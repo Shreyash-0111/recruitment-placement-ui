@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create / Edit Job | Recruitment &amp; Placement Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-wrap">
+        <img src="images/logo.png" alt="Kiran Academy Logo" class="brand-logo">
+        <div>
+          <div class="system-title">Recruitment &amp; Placement Management System</div>
+          <span class="system-subtitle">Kiran Academy</span>
+        </div>
+      </div>
+      <div class="header-user">
+        <div class="user-info">
+          <div class="user-name">recruiter@demo.com</div>
+        </div>
+        <span class="role-pill">Recruiter</span>
+        <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="app-sidebar" aria-label="Main navigation">
+        <ul class="sidebar-nav">
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+          <li><a href="candidates.html" class="nav-link">Candidates</a></li>
+          <li><a href="companies.html" class="nav-link">Companies</a></li>
+          <li><a href="jobs.html" class="nav-link active" aria-current="page">Jobs</a></li>
+          <li><a href="applications.html" class="nav-link">Applications</a></li>
+          <li><a href="interviews.html" class="nav-link">Interviews</a></li>
+          <li><a href="placement-process.html" class="nav-link">Placement Process</a></li>
+          <li><a href="reports.html" class="nav-link">Reports</a></li>
+        </ul>
+        <div class="sidebar-footer">
+          <ul class="sidebar-nav">
+            <li><a href="login.html" class="nav-link">Logout</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="app-main">
+        <div class="container-inner">
+          <div class="page-header">
+            <div>
+              <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="dashboard.html">Home</a> <span>/</span>
+                <a href="jobs.html">Jobs</a> <span>/</span>
+                <strong>Create / Edit Job</strong>
+              </nav>
+              <h1>Create / Edit Job</h1>
+              <p class="text-muted">Pre-filled sample requirement: JOB-2026-001 Infosys Associate Java Developer.</p>
+            </div>
+            <div class="page-actions">
+              <a href="jobs.html" class="btn btn-secondary">Back to Jobs List</a>
+            </div>
+          </div>
+
+          <section class="card" aria-labelledby="job-form-title">
+            <div class="card-header">
+              <h2 id="job-form-title">Job Requirement &amp; Eligibility Form</h2>
+              <span class="badge badge-success">OPEN</span>
+            </div>
+
+            <form action="jobs.html" method="get">
+              <div class="form-section">
+                <h3 class="form-section-title">Basic Information</h3>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="job-company">Company <span class="required-mark">*</span></label>
+                    <select id="job-company" name="company" class="form-control" required>
+                      <option value="">-- Select Company --</option>
+                      <option value="COM101" selected>Infosys</option>
+                      <option value="COM102">TCS</option>
+                      <option value="COM103">Wipro</option>
+                      <option value="COM104">Capgemini</option>
+                      <option value="COM105">TechNova Labs</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="job-code">Job Code <span class="required-mark">*</span></label>
+                    <input type="text" id="job-code" name="job_code" class="form-control" value="JOB-2026-001" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="job-title">Job Title <span class="required-mark">*</span></label>
+                    <input type="text" id="job-title" name="job_title" class="form-control" value="Associate Java Developer" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="job-openings">Number of Openings <span class="required-mark">*</span></label>
+                    <input type="number" id="job-openings" name="openings" class="form-control" value="15" min="1" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="emp-type">Employment Type <span class="required-mark">*</span></label>
+                    <select id="emp-type" name="employment_type" class="form-control" required>
+                      <option value="Full-time" selected>Full-time</option>
+                      <option value="Internship">Internship</option>
+                      <option value="Contract">Contract</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="job-location">Location <span class="required-mark">*</span></label>
+                    <input type="text" id="job-location" name="location" class="form-control" value="Pune" required>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-section">
+                <h3 class="form-section-title">Compensation</h3>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="min-pkg">Minimum Package (LPA)</label>
+                    <input type="number" id="min-pkg" name="min_package" class="form-control" value="4.5" step="0.1" min="0">
+                  </div>
+                  <div class="form-group">
+                    <label for="max-pkg">Maximum Package (LPA)</label>
+                    <input type="number" id="max-pkg" name="max_package" class="form-control" value="6.0" step="0.1" min="0">
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-section">
+                <h3 class="form-section-title">Eligibility Criteria</h3>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="job-qual">Qualification <span class="required-mark">*</span></label>
+                    <select id="job-qual" name="qualification" class="form-control" multiple required>
+                      <option value="BE" selected>BE</option>
+                      <option value="BTech" selected>BTech</option>
+                      <option value="MCA">MCA</option>
+                      <option value="BSc">BSc</option>
+                    </select>
+                    <span class="helper-text">Hold Ctrl / Cmd to select multiple allowed qualifications.</span>
+                  </div>
+                  <div class="form-group">
+                    <label for="min-pct">Minimum Percentage <span class="required-mark">*</span></label>
+                    <input type="number" id="min-pct" name="min_percentage" class="form-control" value="60" min="0" max="100" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="min-year">Minimum Passing Year</label>
+                    <input type="number" id="min-year" name="min_year" class="form-control" value="2024">
+                  </div>
+                  <div class="form-group">
+                    <label for="max-year">Maximum Passing Year</label>
+                    <input type="number" id="max-year" name="max_year" class="form-control" value="2026">
+                  </div>
+                  <div class="form-group">
+                    <label for="max-backlogs">Maximum Backlogs <span class="required-mark">*</span></label>
+                    <input type="number" id="max-backlogs" name="max_backlogs" class="form-control" value="0" min="0" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="exp-req">Experience Required</label>
+                    <input type="text" id="exp-req" name="experience" class="form-control" value="Fresher (0–1 Years)">
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-section">
+                <h3 class="form-section-title">Skills</h3>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="req-tech">Required Technology <span class="required-mark">*</span></label>
+                    <select id="req-tech" name="required_tech" class="form-control" required>
+                      <option value="Java" selected>Java</option>
+                      <option value="Python">Python</option>
+                      <option value="Testing">Testing</option>
+                      <option value="Data Analytics">Data Analytics</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="req-skills">Required Skills <span class="required-mark">*</span></label>
+                    <input type="text" id="req-skills" name="required_skills" class="form-control" value="SQL, OOP" required>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-section">
+                <h3 class="form-section-title">Important Dates &amp; Status</h3>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="posted-date">Posted Date <span class="required-mark">*</span></label>
+                    <input type="date" id="posted-date" name="posted_date" class="form-control" value="2026-10-10" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="deadline-date">Application Deadline <span class="required-mark">*</span></label>
+                    <input type="date" id="deadline-date" name="deadline" class="form-control" value="2026-11-15" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="job-status">Status <span class="required-mark">*</span></label>
+                    <select id="job-status" name="status" class="form-control" required>
+                      <option value="DRAFT">DRAFT</option>
+                      <option value="OPEN" selected>OPEN</option>
+                      <option value="CLOSED">CLOSED</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <a href="jobs.html" class="btn btn-primary">Save Job</a>
+                <a href="jobs.html" class="btn btn-primary">Update Job</a>
+                <a href="jobs.html" class="btn btn-secondary">Cancel</a>
+              </div>
+            </form>
+          </section>
+
+          <section class="validation-preview" aria-labelledby="job-validation-title">
+            <div class="validation-preview-header" id="job-validation-title">
+              Validation preview (prototype only)
+            </div>
+            <p class="helper-text mb-md">The main form above uses valid sample data. Below are example invalid field states demonstrated by this screen:</p>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="err-openings">Number of Openings (zero example)</label>
+                <input type="number" id="err-openings" class="form-control is-invalid" value="0" readonly>
+                <span class="field-error">Number of openings must be greater than zero.</span>
+              </div>
+              <div class="form-group">
+                <label for="err-deadline">Application Deadline (before posted date example)</label>
+                <input type="date" id="err-deadline" class="form-control is-invalid" value="2026-10-01" readonly>
+                <span class="field-error">Application deadline cannot be before posted date.</span>
+              </div>
+              <div class="form-group">
+                <label for="err-pkg">Minimum Package (exceeds max example: Min 7.5 / Max 6.0)</label>
+                <input type="number" id="err-pkg" class="form-control is-invalid" value="7.5" readonly>
+                <span class="field-error">Minimum package cannot exceed maximum package.</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

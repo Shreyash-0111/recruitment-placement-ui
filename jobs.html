@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Openings | Recruitment &amp; Placement Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-wrap">
+        <img src="images/logo.png" alt="Kiran Academy Logo" class="brand-logo">
+        <div>
+          <div class="system-title">Recruitment &amp; Placement Management System</div>
+          <span class="system-subtitle">Kiran Academy</span>
+        </div>
+      </div>
+      <div class="header-user">
+        <div class="user-info">
+          <div class="user-name">recruiter@demo.com</div>
+        </div>
+        <span class="role-pill">Recruiter</span>
+        <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="app-sidebar" aria-label="Main navigation">
+        <ul class="sidebar-nav">
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+          <li><a href="candidates.html" class="nav-link">Candidates</a></li>
+          <li><a href="companies.html" class="nav-link">Companies</a></li>
+          <li><a href="jobs.html" class="nav-link active" aria-current="page">Jobs</a></li>
+          <li><a href="applications.html" class="nav-link">Applications</a></li>
+          <li><a href="interviews.html" class="nav-link">Interviews</a></li>
+          <li><a href="placement-process.html" class="nav-link">Placement Process</a></li>
+          <li><a href="reports.html" class="nav-link">Reports</a></li>
+        </ul>
+        <div class="sidebar-footer">
+          <ul class="sidebar-nav">
+            <li><a href="login.html" class="nav-link">Logout</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="app-main">
+        <div class="container-inner">
+          <div class="page-header">
+            <div>
+              <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="dashboard.html">Home</a> <span>/</span> <strong>Jobs</strong>
+              </nav>
+              <h1>Job Openings</h1>
+              <p class="text-muted">Browse and manage active and historical job requirements.</p>
+            </div>
+            <div class="page-actions">
+              <a href="job-form.html" class="btn btn-primary">+ Create Job</a>
+            </div>
+          </div>
+
+          <section class="kpi-grid" aria-label="Job Summary Cards">
+            <div class="kpi-card">
+              <div class="kpi-label">Total Jobs</div>
+              <div class="kpi-value">30</div>
+              <div class="kpi-sub">Active &amp; historical requirements</div>
+            </div>
+            <div class="kpi-card kpi-success">
+              <div class="kpi-label">Open Jobs</div>
+              <div class="kpi-value">28</div>
+              <div class="kpi-sub">8 sample jobs shown below</div>
+            </div>
+            <div class="kpi-card kpi-warn">
+              <div class="kpi-label">Draft Jobs</div>
+              <div class="kpi-value">1</div>
+              <div class="kpi-sub">Pending publishing</div>
+            </div>
+            <div class="kpi-card kpi-neutral">
+              <div class="kpi-label">Closed Jobs</div>
+              <div class="kpi-value">1</div>
+              <div class="kpi-sub">Deadline completed</div>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="job-filter-title">
+            <div class="card-header">
+              <h2 id="job-filter-title">Job Filter Panel</h2>
+            </div>
+            <form action="jobs.html" method="get">
+              <div class="filter-grid">
+                <div class="form-group">
+                  <label for="job-code">Job Code</label>
+                  <input type="text" id="job-code" name="job_code" class="form-control" placeholder="e.g. JOB-2026-001">
+                </div>
+                <div class="form-group">
+                  <label for="job-company">Company</label>
+                  <select id="job-company" name="company" class="form-control">
+                    <option value="">All Companies</option>
+                    <option value="Infosys">Infosys</option>
+                    <option value="TCS">TCS</option>
+                    <option value="Wipro">Wipro</option>
+                    <option value="Capgemini">Capgemini</option>
+                    <option value="TechNova Labs">TechNova Labs</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="job-tech">Technology</label>
+                  <select id="job-tech" name="technology" class="form-control">
+                    <option value="">All Technologies</option>
+                    <option value="Java">Java</option>
+                    <option value="Python">Python</option>
+                    <option value="Testing">Testing</option>
+                    <option value="Data Analytics">Data Analytics</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="job-location">Location</label>
+                  <select id="job-location" name="location" class="form-control">
+                    <option value="">All Locations</option>
+                    <option value="Pune">Pune</option>
+                    <option value="Bengaluru">Bengaluru</option>
+                    <option value="Mumbai">Mumbai</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="job-status">Job Status</label>
+                  <select id="job-status" name="status" class="form-control">
+                    <option value="">All Statuses</option>
+                    <option value="DRAFT">DRAFT</option>
+                    <option value="OPEN">OPEN</option>
+                    <option value="CLOSED">CLOSED</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="job-type">Employment Type</label>
+                  <select id="job-type" name="employment_type" class="form-control">
+                    <option value="">All Types</option>
+                    <option value="Full-time">Full-time</option>
+                    <option value="Internship">Internship</option>
+                    <option value="Contract">Contract</option>
+                  </select>
+                </div>
+              </div>
+              <div class="btn-group mt-md">
+                <button type="submit" class="btn btn-primary">Search</button>
+                <button type="reset" class="btn btn-secondary">Reset</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="card" aria-labelledby="jobs-table-title">
+            <div class="card-header">
+              <h2 id="jobs-table-title">Job Openings List</h2>
+              <span class="text-muted">Showing 8 of 30 jobs</span>
+            </div>
+            <div class="table-wrapper">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Job Code</th>
+                    <th>Company</th>
+                    <th>Job Title</th>
+                    <th>Openings</th>
+                    <th>Tech</th>
+                    <th>Type</th>
+                    <th>Location</th>
+                    <th>Package</th>
+                    <th>Posted Date</th>
+                    <th>Deadline</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>JOB-2026-001</td>
+                    <td>Infosys</td>
+                    <td>Associate Java Developer</td>
+                    <td>15 Openings</td>
+                    <td>Java</td>
+                    <td>Full-time</td>
+                    <td>Pune</td>
+                    <td>4.5–6.0 LPA</td>
+                    <td>10-Oct-2026</td>
+                    <td>15-Nov-2026</td>
+                    <td><span class="badge badge-success">OPEN</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="job-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                        <a href="applications.html" class="btn btn-outline btn-sm">View Applications</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>JOB-2026-002</td>
+                    <td>TCS</td>
+                    <td>Java Developer</td>
+                    <td>10 Openings</td>
+                    <td>Java</td>
+                    <td>Full-time</td>
+                    <td>Pune</td>
+                    <td>4.8–6.2 LPA</td>
+                    <td>15-Sep-2026</td>
+                    <td>10-Nov-2026</td>
+                    <td><span class="badge badge-success">OPEN</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="job-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                        <a href="applications.html" class="btn btn-outline btn-sm">View Applications</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>JOB-2026-003</td>
+                    <td>Wipro</td>
+                    <td>Python Data Analyst</td>
+                    <td>8 Openings</td>
+                    <td>Python</td>
+                    <td>Full-time</td>
+                    <td>Bengaluru</td>
+                    <td>4.0–5.5 LPA</td>
+                    <td>25-Aug-2026</td>
+                    <td>20-Nov-2026</td>
+                    <td><span class="badge badge-success">OPEN</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="job-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                        <a href="applications.html" class="btn btn-outline btn-sm">View Applications</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>JOB-2026-004</td>
+                    <td>Capgemini</td>
+                    <td>QA Automation Engineer</td>
+                    <td>6 Openings</td>
+                    <td>Testing</td>
+                    <td>Full-time</td>
+                    <td>Mumbai</td>
+                    <td>4.2–5.5 LPA</td>
+                    <td>12-Oct-2026</td>
+                    <td>18-Nov-2026</td>
+                    <td><span class="badge badge-success">OPEN</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="job-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                        <a href="applications.html" class="btn btn-outline btn-sm">View Applications</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>JOB-2026-005</td>
+                    <td>TechNova Labs</td>
+                    <td>Junior Data Analyst</td>
+                    <td>4 Openings</td>
+                    <td>Data Analytics</td>
+                    <td>Internship</td>
+                    <td>Pune</td>
+                    <td>2.4–3.6 LPA</td>
+                    <td>01-Sep-2026</td>
+                    <td>25-Nov-2026</td>
+                    <td><span class="badge badge-success">OPEN</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="job-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                        <a href="applications.html" class="btn btn-outline btn-sm">View Applications</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>JOB-2026-006</td>
+                    <td>Infosys</td>
+                    <td>Software Test Trainee</td>
+                    <td>12 Openings</td>
+                    <td>Testing</td>
+                    <td>Full-time</td>
+                    <td>Pune</td>
+                    <td>3.6–4.5 LPA</td>
+                    <td>08-Oct-2026</td>
+                    <td>22-Nov-2026</td>
+                    <td><span class="badge badge-success">OPEN</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="job-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                        <a href="applications.html" class="btn btn-outline btn-sm">View Applications</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>JOB-2026-007</td>
+                    <td>TCS</td>
+                    <td>Python Trainee</td>
+                    <td>5 Openings</td>
+                    <td>Python</td>
+                    <td>Contract</td>
+                    <td>Pune</td>
+                    <td>3.5–4.5 LPA</td>
+                    <td>30-Oct-2026</td>
+                    <td>30-Nov-2026</td>
+                    <td><span class="badge badge-warn">DRAFT</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="job-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                        <a href="applications.html" class="btn btn-outline btn-sm">View Applications</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>JOB-2026-008</td>
+                    <td>Wipro</td>
+                    <td>Associate Software Engineer</td>
+                    <td>10 Openings</td>
+                    <td>Java</td>
+                    <td>Full-time</td>
+                    <td>Bengaluru</td>
+                    <td>4.5–5.5 LPA</td>
+                    <td>15-Sep-2026</td>
+                    <td>25-Oct-2026</td>
+                    <td><span class="badge badge-neutral">CLOSED</span></td>
+                    <td>
+                      <div class="table-actions">
+                        <a href="job-form.html" class="btn btn-secondary btn-sm">Edit</a>
+                        <a href="applications.html" class="btn btn-outline btn-sm">View Applications</a>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
