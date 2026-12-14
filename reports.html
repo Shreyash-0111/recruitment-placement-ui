@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports | Recruitment &amp; Placement Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand-wrap">
+        <img src="images/logo.png" alt="Kiran Academy Logo" class="brand-logo">
+        <div>
+          <div class="system-title">Recruitment &amp; Placement Management System</div>
+          <span class="system-subtitle">Kiran Academy</span>
+        </div>
+      </div>
+      <div class="header-user">
+        <div class="user-info">
+          <div class="user-name">recruiter@demo.com</div>
+        </div>
+        <span class="role-pill">Recruiter</span>
+        <a href="login.html" class="btn btn-outline btn-sm">Logout</a>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="app-sidebar" aria-label="Main navigation">
+        <ul class="sidebar-nav">
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+          <li><a href="candidates.html" class="nav-link">Candidates</a></li>
+          <li><a href="companies.html" class="nav-link">Companies</a></li>
+          <li><a href="jobs.html" class="nav-link">Jobs</a></li>
+          <li><a href="applications.html" class="nav-link">Applications</a></li>
+          <li><a href="interviews.html" class="nav-link">Interviews</a></li>
+          <li><a href="placement-process.html" class="nav-link">Placement Process</a></li>
+          <li><a href="reports.html" class="nav-link active" aria-current="page">Reports</a></li>
+        </ul>
+        <div class="sidebar-footer">
+          <ul class="sidebar-nav">
+            <li><a href="login.html" class="nav-link">Logout</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="app-main">
+        <div class="container-inner">
+          <div class="page-header">
+            <div>
+              <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="dashboard.html">Home</a> <span>/</span> <strong>Reports</strong>
+              </nav>
+              <h1>Reports</h1>
+              <p class="text-muted">Management-level recruitment and placement insights | <strong>Period: 01-Jan-2026 to 02-Nov-2026</strong></p>
+            </div>
+            <div class="page-actions">
+              <button type="button" class="btn btn-outline">Print / Export (prototype only)</button>
+            </div>
+          </div>
+
+          <section class="card" aria-labelledby="report-filter-title">
+            <div class="card-header">
+              <h2 id="report-filter-title">Report Filters</h2>
+              <span class="badge badge-info">Period: 01-Jan-2026 to 02-Nov-2026</span>
+            </div>
+            <form action="reports.html" method="get">
+              <div class="filter-grid">
+                <div class="form-group">
+                  <label for="rep-date-from">Date From</label>
+                  <input type="date" id="rep-date-from" name="date_from" class="form-control" value="2026-01-01">
+                </div>
+                <div class="form-group">
+                  <label for="rep-date-to">Date To</label>
+                  <input type="date" id="rep-date-to" name="date_to" class="form-control" value="2026-11-02">
+                </div>
+                <div class="form-group">
+                  <label for="rep-tech">Technology</label>
+                  <select id="rep-tech" name="technology" class="form-control">
+                    <option value="">All Technologies</option>
+                    <option value="Java">Java</option>
+                    <option value="Python">Python</option>
+                    <option value="Testing">Testing</option>
+                    <option value="Data Analytics">Data Analytics</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="rep-company">Company</label>
+                  <select id="rep-company" name="company" class="form-control">
+                    <option value="">All Companies</option>
+                    <option value="Infosys">Infosys</option>
+                    <option value="TCS">TCS</option>
+                    <option value="Wipro">Wipro</option>
+                    <option value="Capgemini">Capgemini</option>
+                    <option value="TechNova Labs">TechNova Labs</option>
+                    <option value="Apex Analytics">Apex Analytics</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="rep-recruiter">Recruiter</label>
+                  <select id="rep-recruiter" name="recruiter" class="form-control">
+                    <option value="">All Recruiters</option>
+                    <option value="Anita Bhosale">Anita Bhosale</option>
+                    <option value="Suresh Patil">Suresh Patil</option>
+                    <option value="Meera Nair">Meera Nair</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="rep-year">Passing Year</label>
+                  <select id="rep-year" name="passing_year" class="form-control">
+                    <option value="">All Years</option>
+                    <option value="2026">2026</option>
+                    <option value="2025">2025</option>
+                    <option value="2024">2024</option>
+                    <option value="2023">2023</option>
+                  </select>
+                </div>
+              </div>
+              <div class="btn-group mt-md">
+                <button type="submit" class="btn btn-primary">Apply Filters</button>
+                <button type="reset" class="btn btn-secondary">Reset</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="kpi-grid" aria-label="Reports KPI Cards">
+            <div class="kpi-card">
+              <div class="kpi-label">Applications</div>
+              <div class="kpi-value">1,200</div>
+              <div class="kpi-sub">Total received</div>
+            </div>
+            <div class="kpi-card kpi-info">
+              <div class="kpi-label">Interviews</div>
+              <div class="kpi-value">480</div>
+              <div class="kpi-sub">760 shortlisted</div>
+            </div>
+            <div class="kpi-card kpi-success">
+              <div class="kpi-label">Selected</div>
+              <div class="kpi-value">210</div>
+              <div class="kpi-sub">Offers extended</div>
+            </div>
+            <div class="kpi-card kpi-success">
+              <div class="kpi-label">Joined</div>
+              <div class="kpi-value">175</div>
+              <div class="kpi-sub">Confirmed joinings</div>
+            </div>
+            <div class="kpi-card kpi-warn">
+              <div class="kpi-label">Placement % (Offer-to-Join)</div>
+              <div class="kpi-value">83.3%</div>
+              <div class="kpi-sub">175 / 210 offers joined</div>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="rep-funnel-title">
+            <div class="card-header">
+              <h2 id="rep-funnel-title">Recruitment Funnel</h2>
+              <span class="text-muted">Period: 01-Jan-2026 to 02-Nov-2026</span>
+            </div>
+            <div class="funnel-list">
+              <div class="funnel-row">
+                <div class="funnel-meta"><span>Applications</span><span>1,200 (100%)</span></div>
+                <div class="funnel-track"><div class="funnel-fill" style="width: 100%;"></div></div>
+              </div>
+              <div class="funnel-row">
+                <div class="funnel-meta"><span>Shortlisted</span><span>760 (63.3%)</span></div>
+                <div class="funnel-track"><div class="funnel-fill stage-2" style="width: 63.3%;"></div></div>
+              </div>
+              <div class="funnel-row">
+                <div class="funnel-meta"><span>Interviewed</span><span>480 (40.0%)</span></div>
+                <div class="funnel-track"><div class="funnel-fill stage-3" style="width: 40%;"></div></div>
+              </div>
+              <div class="funnel-row">
+                <div class="funnel-meta"><span>Selected</span><span>210 (17.5%)</span></div>
+                <div class="funnel-track"><div class="funnel-fill stage-4" style="width: 17.5%;"></div></div>
+              </div>
+              <div class="funnel-row">
+                <div class="funnel-meta"><span>Joined</span><span>175 (14.6%)</span></div>
+                <div class="funnel-track"><div class="funnel-fill stage-5" style="width: 14.6%;"></div></div>
+              </div>
+            </div>
+          </section>
+
+          <div class="grid-2">
+            <section class="card" aria-labelledby="rep-company-title">
+              <div class="card-header">
+                <h2 id="rep-company-title">Company-wise Placement</h2>
+              </div>
+              <div class="table-wrapper">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Company</th>
+                      <th>Selected</th>
+                      <th>Joined</th>
+                      <th>Offer-to-Join %</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Infosys</td>
+                      <td>62</td>
+                      <td>50</td>
+                      <td>80.6%</td>
+                    </tr>
+                    <tr>
+                      <td>TCS</td>
+                      <td>58</td>
+                      <td>48</td>
+                      <td>82.8%</td>
+                    </tr>
+                    <tr>
+                      <td>Wipro</td>
+                      <td>40</td>
+                      <td>34</td>
+                      <td>85.0%</td>
+                    </tr>
+                    <tr>
+                      <td>Capgemini</td>
+                      <td>28</td>
+                      <td>23</td>
+                      <td>82.1%</td>
+                    </tr>
+                    <tr>
+                      <td>TechNova Labs</td>
+                      <td>14</td>
+                      <td>12</td>
+                      <td>85.7%</td>
+                    </tr>
+                    <tr>
+                      <td>Apex Analytics</td>
+                      <td>8</td>
+                      <td>8</td>
+                      <td>100.0%</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Total</strong></td>
+                      <td><strong>210</strong></td>
+                      <td><strong>175</strong></td>
+                      <td><strong>83.3%</strong></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="card" aria-labelledby="rep-tech-title">
+              <div class="card-header">
+                <h2 id="rep-tech-title">Technology-wise Placement</h2>
+              </div>
+              <div class="table-wrapper">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Technology</th>
+                      <th>Selected</th>
+                      <th>Joined</th>
+                      <th>Offer-to-Join %</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Java</td>
+                      <td>84</td>
+                      <td>70</td>
+                      <td>83.3%</td>
+                    </tr>
+                    <tr>
+                      <td>Python</td>
+                      <td>52</td>
+                      <td>43</td>
+                      <td>82.7%</td>
+                    </tr>
+                    <tr>
+                      <td>Testing</td>
+                      <td>40</td>
+                      <td>33</td>
+                      <td>82.5%</td>
+                    </tr>
+                    <tr>
+                      <td>Data Analytics</td>
+                      <td>34</td>
+                      <td>29</td>
+                      <td>85.3%</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Total</strong></td>
+                      <td><strong>210</strong></td>
+                      <td><strong>175</strong></td>
+                      <td><strong>83.3%</strong></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <section class="card" aria-labelledby="rep-recruiter-title">
+            <div class="card-header">
+              <h2 id="rep-recruiter-title">Recruiter Performance</h2>
+            </div>
+            <div class="table-wrapper">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Recruiter</th>
+                    <th>Applications</th>
+                    <th>Selected</th>
+                    <th>Joined</th>
+                    <th>Offer-to-Join %</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Anita Bhosale</td>
+                    <td>430</td>
+                    <td>78</td>
+                    <td>66</td>
+                    <td>84.6%</td>
+                  </tr>
+                  <tr>
+                    <td>Suresh Patil</td>
+                    <td>400</td>
+                    <td>70</td>
+                    <td>58</td>
+                    <td>82.9%</td>
+                  </tr>
+                  <tr>
+                    <td>Meera Nair</td>
+                    <td>370</td>
+                    <td>62</td>
+                    <td>51</td>
+                    <td>82.3%</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Total</strong></td>
+                    <td><strong>1,200</strong></td>
+                    <td><strong>210</strong></td>
+                    <td><strong>175</strong></td>
+                    <td><strong>83.3%</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <div class="grid-2">
+            <section class="card" aria-labelledby="rep-pending-int-title">
+              <div class="card-header">
+                <h2 id="rep-pending-int-title">Pending Interviews</h2>
+                <a href="interviews.html" class="btn btn-outline btn-sm">Open Interviews</a>
+              </div>
+              <div class="table-wrapper">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Interview ID</th>
+                      <th>Candidate</th>
+                      <th>Company</th>
+                      <th>Job Code</th>
+                      <th>Scheduled</th>
+                      <th>Mode</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>INT1008</td>
+                      <td><a href="candidate-details.html">Rahul Patil</a></td>
+                      <td>Infosys</td>
+                      <td>JOB-2026-001</td>
+                      <td>03-Nov-2026 11:30 AM</td>
+                      <td>ONLINE</td>
+                      <td><span class="badge badge-info">SCHEDULED</span></td>
+                    </tr>
+                    <tr>
+                      <td>INT1005</td>
+                      <td>Amit Deshmukh</td>
+                      <td>Capgemini</td>
+                      <td>JOB-2026-004</td>
+                      <td>04-Nov-2026 10:30 AM</td>
+                      <td>ONLINE</td>
+                      <td><span class="badge badge-info">SCHEDULED</span></td>
+                    </tr>
+                    <tr>
+                      <td>INT1006</td>
+                      <td>Neha Verma</td>
+                      <td>Wipro</td>
+                      <td>JOB-2026-003</td>
+                      <td>05-Nov-2026 03:00 PM</td>
+                      <td>TELEPHONIC</td>
+                      <td><span class="badge badge-warn">RESCHEDULED</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="card" aria-labelledby="rep-aging-title">
+              <div class="card-header">
+                <h2 id="rep-aging-title">Open Job Aging (as of 02-Nov-2026)</h2>
+                <a href="jobs.html" class="btn btn-outline btn-sm">Open Jobs</a>
+              </div>
+              <div class="table-wrapper">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Job Code</th>
+                      <th>Company</th>
+                      <th>Job Title</th>
+                      <th>Posted Date</th>
+                      <th>Age (Days)</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>JOB-2026-003</td>
+                      <td>Wipro</td>
+                      <td>Python Data Analyst</td>
+                      <td>25-Aug-2026</td>
+                      <td>69 days</td>
+                      <td><span class="badge badge-success">OPEN</span></td>
+                    </tr>
+                    <tr>
+                      <td>JOB-2026-005</td>
+                      <td>TechNova Labs</td>
+                      <td>Junior Data Analyst</td>
+                      <td>01-Sep-2026</td>
+                      <td>62 days</td>
+                      <td><span class="badge badge-success">OPEN</span></td>
+                    </tr>
+                    <tr>
+                      <td>JOB-2026-002</td>
+                      <td>TCS</td>
+                      <td>Java Developer</td>
+                      <td>15-Sep-2026</td>
+                      <td>48 days</td>
+                      <td><span class="badge badge-success">OPEN</span></td>
+                    </tr>
+                    <tr>
+                      <td>JOB-2026-006</td>
+                      <td>Infosys</td>
+                      <td>Software Test Trainee</td>
+                      <td>08-Oct-2026</td>
+                      <td>25 days</td>
+                      <td><span class="badge badge-success">OPEN</span></td>
+                    </tr>
+                    <tr>
+                      <td>JOB-2026-001</td>
+                      <td>Infosys</td>
+                      <td>Associate Java Developer</td>
+                      <td>10-Oct-2026</td>
+                      <td>23 days</td>
+                      <td><span class="badge badge-success">OPEN</span></td>
+                    </tr>
+                    <tr>
+                      <td>JOB-2026-004</td>
+                      <td>Capgemini</td>
+                      <td>QA Automation Engineer</td>
+                      <td>12-Oct-2026</td>
+                      <td>21 days</td>
+                      <td><span class="badge badge-success">OPEN</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
